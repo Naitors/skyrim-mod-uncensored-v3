@@ -1,0 +1,113 @@
+{
+  "_": "SPOILERS. How Gudrun looks. The rules: expansion-build.md, \"How the eight look\". shape: from -2 to 2 among the women of the same race. body: from -1 to 1. Faces are made on the gaming PC by tools/faces.py, the fixed body by tools/bodies.py.",
+  "outline": "broad and strong, two thick plaits to the chest, a visor pushed up like a second brow, two cloth ends behind",
+  "colour": [
+    190,
+    88,
+    30
+  ],
+  "colour_name": "ember orange, seen through",
+  "hair": "wheat blonde, two plaits as thick as a wrist",
+  "signature": "a visor of smoked ember glass in riveted iron, pushed up on her brow, on a folded ember cloth knotted behind",
+  "detail": "a stump of chalk behind her right ear, worn to a slant, for writing the bill",
+  "age": 30,
+  "height": 1.04,
+  "face": {
+    "races": [
+      "Nord"
+    ],
+    "shape": {
+      "long": -0.5,
+      "jaw": 2,
+      "chin": 1.5,
+      "nose_long": 0,
+      "nose_wide": 1,
+      "nose_hook": 0.5,
+      "mouth_wide": 1.5,
+      "lips": 0.5,
+      "brow_heavy": 1,
+      "brow_arch": 0,
+      "eyes_large": 0,
+      "eyes_apart": 0.5,
+      "cheekbones": 0
+    },
+    "words": "broad and handsome; a square jaw; a nose that was broken once and set by herself; a wide generous mouth; laughter at the corners of her eyes",
+    "skin": "fair, weathered, warm",
+    "eyes": "hazel",
+    "brows": "fair, thick, singed short at the left end",
+    "lips": "her own",
+    "makeup": "none; soot",
+    "marks": [
+      {
+        "kind": "freckles",
+        "at": "cheek_left",
+        "spread": [
+          0.05,
+          0.04
+        ],
+        "count": 9,
+        "size": [
+          0.004,
+          0.008
+        ],
+        "colour": [
+          225,
+          190,
+          170
+        ],
+        "much": 0.55,
+        "why": "small old burns, from sparks"
+      },
+      {
+        "kind": "smudge",
+        "at": "cheek_right",
+        "spread": [
+          0.06,
+          0.03
+        ],
+        "colour": [
+          36,
+          30,
+          28
+        ],
+        "much": 0.28
+      },
+      {
+        "kind": "scar",
+        "at": "chin",
+        "run": [
+          -0.012,
+          0.015,
+          0.01,
+          -0.012
+        ],
+        "width": 0.006,
+        "colour": [
+          214,
+          170,
+          150
+        ],
+        "much": 0.5
+      }
+    ]
+  },
+  "body": {
+    "weight": 80,
+    "shoulders": 0.9,
+    "arms": 0.9,
+    "ribs": 0.7,
+    "bust": 0.2,
+    "waist": 0.45,
+    "belly": 0.25,
+    "hips": 0.5,
+    "thighs": 0.6,
+    "calves": 0.6,
+    "muscle": 0.9
+  },
+  "light": {
+    "side": "right",
+    "high": "low, no higher than her chin",
+    "warm": "very: the forge itself",
+    "why": "It comes low and from the side, so the broken nose and the jaw get their shadows and the glass over her brow lights up from behind."
+  }
+}

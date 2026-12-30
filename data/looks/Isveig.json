@@ -1,0 +1,91 @@
+{
+  "_": "SPOILERS. How Isveig looks. The rules: expansion-build.md, \"How the eight look\". shape: from -2 to 2 among the women of the same race. body: from -1 to 1. Faces are made on the gaming PC by tools/faces.py, the fixed body by tools/bodies.py.",
+  "outline": "tall, everything about her head swept to her left by a wind that stopped",
+  "colour": [
+    184,
+    182,
+    206
+  ],
+  "colour_name": "winter dusk: silver and grey violet",
+  "hair": "white blonde, very long, loose, straight",
+  "signature": "the stopped wind: a sweep of clear ice behind her left ear",
+  "detail": "a single snow crystal at her collar, large and perfect, and never the same one two days running",
+  "age": 30,
+  "height": 1.06,
+  "face": {
+    "races": [
+      "Nord",
+      "Breton"
+    ],
+    "shape": {
+      "long": 2,
+      "jaw": 0.5,
+      "chin": 0,
+      "nose_long": 1.5,
+      "nose_wide": 0,
+      "nose_hook": 0,
+      "mouth_wide": 0.5,
+      "lips": 0.5,
+      "brow_heavy": -1,
+      "brow_arch": 0,
+      "eyes_large": 0,
+      "eyes_apart": 1,
+      "cheekbones": 2
+    },
+    "words": "long and noble; high wide cheekbones; a long straight nose; a calm level mouth; a face used to receiving people",
+    "skin": "snow at dusk",
+    "eyes": "silver, a little violet",
+    "brows": "white, thin",
+    "lips": "cold rose",
+    "makeup": "white lashes; frost dusted along the cheekbones",
+    "marks": [
+      {
+        "kind": "frost",
+        "at": "cheek_left",
+        "spread": [
+          0.09,
+          0.03
+        ],
+        "colour": [
+          232,
+          238,
+          255
+        ],
+        "much": 0.45
+      },
+      {
+        "kind": "frost",
+        "at": "cheek_right",
+        "spread": [
+          0.09,
+          0.03
+        ],
+        "colour": [
+          232,
+          238,
+          255
+        ],
+        "much": 0.45
+      }
+    ]
+  },
+  "body": {
+    "weight": 55,
+    "shoulders": 0.3,
+    "arms": -0.4,
+    "ribs": 0,
+    "bust": 0.3,
+    "waist": -0.3,
+    "belly": -0.3,
+    "hips": 0.4,
+    "thighs": 0,
+    "calves": 0,
+    "muscle": -0.2
+  },
+  "light": {
+    "side": "left",
+    "high": "a little above her eyes, like a window",
+    "warm": "cool from the window first, and one warm candle on the other side",
+    "why": "She is the only one the window flatters. Cool light runs down the long face and lights the ice from behind; the one candle keeps the other cheek alive."
+  }
+}

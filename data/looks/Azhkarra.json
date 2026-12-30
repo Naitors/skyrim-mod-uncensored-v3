@@ -1,0 +1,80 @@
+{
+  "_": "SPOILERS. How Azhkarra looks. The rules: expansion-build.md, \"How the eight look\". shape: from -2 to 2 among the women of the same race. body: from -1 to 1. Faces are made on the gaming PC by tools/faces.py, the fixed body by tools/bodies.py.",
+  "outline": "square and upright; two horns swept back in a V over a breastplate",
+  "colour": [
+    70,
+    68,
+    72
+  ],
+  "colour_name": "dark ash-grey, with white lace and steel",
+  "hair": "black, her own, scraped back flat",
+  "signature": "two horns, rising through the starched band",
+  "detail": "polished brass caps on the tips of her horns, so that they leave no marks on the lintels",
+  "age": 30,
+  "height": 1.02,
+  "face": {
+    "races": [
+      "Dark Elf"
+    ],
+    "shape": {
+      "long": 0.5,
+      "jaw": 0.5,
+      "chin": 1,
+      "nose_long": 1.5,
+      "nose_wide": 0.5,
+      "nose_hook": 1.5,
+      "mouth_wide": 0.5,
+      "lips": 0,
+      "brow_heavy": 1.5,
+      "brow_arch": -1.5,
+      "eyes_large": 0,
+      "eyes_apart": 0,
+      "cheekbones": 1.5
+    },
+    "words": "sharp and level; a strong bridged nose; high hard cheekbones; straight severe brows; a firm mouth that has given orders",
+    "skin": "ash-grey",
+    "eyes": "red, steady",
+    "brows": "black, straight, thick",
+    "lips": "charcoal",
+    "makeup": "a hard black line all round the eye, the same on both sides to a hair",
+    "marks": [
+      {
+        "kind": "scar",
+        "at": "brow_left",
+        "run": [
+          -0.02,
+          0.05,
+          0.03,
+          -0.045
+        ],
+        "width": 0.008,
+        "colour": [
+          150,
+          140,
+          140
+        ],
+        "much": 0.55,
+        "why": "an old cut through the left brow, from the breach"
+      }
+    ]
+  },
+  "body": {
+    "weight": 55,
+    "shoulders": 0.4,
+    "arms": 0.3,
+    "ribs": 0.2,
+    "bust": -0.1,
+    "waist": -0.2,
+    "belly": -0.4,
+    "hips": -0.1,
+    "thighs": 0.1,
+    "calves": 0.2,
+    "muscle": 0.6
+  },
+  "light": {
+    "side": "left",
+    "high": "level with her eyes",
+    "warm": "warm and even: a lamp on a wall, not a flame that jumps",
+    "why": "It draws the bridge of her nose and the straight brow, puts a red point into each eye and a gold one on each horn, and leaves no corner for dust to hide in."
+  }
+}

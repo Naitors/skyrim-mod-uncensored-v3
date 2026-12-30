@@ -1,0 +1,263 @@
+{
+  "_": "SPOILERS. How Linn looks. The rules: expansion-build.md, \"How the eight look\". shape: from -2 to 2 among the women of the same race. body: from -1 to 1. Faces are made on the gaming PC by tools/faces.py, the fixed body by tools/bodies.py.",
+  "outline": "long and slight, two tall fins rising through her hood like horns, wet strands to the waist",
+  "colour": [
+    52,
+    136,
+    148
+  ],
+  "colour_name": "aqua, skin and all",
+  "hair": "sea black, very long, wet, in a few heavy locks that run together at the nape and to points at the ends; swept back off the brow, nothing piled",
+  "signature": "two fins, and a net of river pearls",
+  "detail": "two shells in the net and one tenant: he is at her right temple today, and tomorrow he has moved to her left, where he isn't receiving",
+  "age": 30,
+  "height": 0.98,
+  "face": {
+    "races": [
+      "Dark Elf",
+      "Breton",
+      "Nord"
+    ],
+    "shape": {
+      "long": -0.5,
+      "jaw": -1,
+      "chin": -0.5,
+      "nose_long": -1,
+      "nose_wide": -0.5,
+      "nose_hook": -1.5,
+      "mouth_wide": 2,
+      "lips": -1.5,
+      "brow_heavy": -2,
+      "brow_arch": 0,
+      "eyes_large": 1.5,
+      "eyes_apart": 2,
+      "cheekbones": 1
+    },
+    "words": "not quite human: eyes too large and too far apart, a flat short nose, a wide thin mouth that turns up at the corners, almost no brows; serene, plainly a grown woman",
+    "skin": "blue-grey under a wet sheen",
+    "eyes": "pale sea-glass green with a dark ring round it, hardly any white; she forgets to blink",
+    "brows": "next to none: a pale line, where the bone is",
+    "lips": "blue-grey, thin, wet, darker where they meet; the corners turn up by themselves",
+    "makeup": "none; a wet light along the cheekbones and on the lids, as if she had come up a moment ago",
+    "marks": [
+      {
+        "kind": "scales",
+        "at": "temple_left",
+        "spread": [
+          0.05,
+          0.08
+        ],
+        "colour": [
+          120,
+          190,
+          200
+        ],
+        "much": 0.34,
+        "why": "river scales, largest at the hairline"
+      },
+      {
+        "kind": "scales",
+        "at": "cheek_left",
+        "off": [
+          -0.055,
+          0.03
+        ],
+        "spread": [
+          0.05,
+          0.025
+        ],
+        "colour": [
+          150,
+          205,
+          210
+        ],
+        "much": 0.16,
+        "why": "and nearly gone where the cheekbone catches the light"
+      },
+      {
+        "kind": "line",
+        "at": "jaw_left",
+        "off": [
+          -0.004,
+          0.03
+        ],
+        "run": [
+          0,
+          0.022,
+          0.006,
+          -0.022
+        ],
+        "width": 0.004,
+        "colour": [
+          70,
+          112,
+          124
+        ],
+        "much": 0.4,
+        "why": "three fine closed lines behind the jaw: she is not using them"
+      },
+      {
+        "kind": "line",
+        "at": "jaw_left",
+        "off": [
+          -0.02,
+          0.024
+        ],
+        "run": [
+          0,
+          0.022,
+          0.006,
+          -0.022
+        ],
+        "width": 0.004,
+        "colour": [
+          70,
+          112,
+          124
+        ],
+        "much": 0.4
+      },
+      {
+        "kind": "line",
+        "at": "jaw_left",
+        "off": [
+          -0.036,
+          0.018
+        ],
+        "run": [
+          0,
+          0.022,
+          0.006,
+          -0.022
+        ],
+        "width": 0.004,
+        "colour": [
+          70,
+          112,
+          124
+        ],
+        "much": 0.4
+      },
+      {
+        "kind": "scales",
+        "at": "temple_right",
+        "spread": [
+          0.05,
+          0.08
+        ],
+        "colour": [
+          120,
+          190,
+          200
+        ],
+        "much": 0.34,
+        "why": "river scales, largest at the hairline"
+      },
+      {
+        "kind": "scales",
+        "at": "cheek_right",
+        "off": [
+          0.055,
+          0.03
+        ],
+        "spread": [
+          0.05,
+          0.025
+        ],
+        "colour": [
+          150,
+          205,
+          210
+        ],
+        "much": 0.16,
+        "why": "and nearly gone where the cheekbone catches the light"
+      },
+      {
+        "kind": "line",
+        "at": "jaw_right",
+        "off": [
+          0.004,
+          0.03
+        ],
+        "run": [
+          0,
+          0.022,
+          -0.006,
+          -0.022
+        ],
+        "width": 0.004,
+        "colour": [
+          70,
+          112,
+          124
+        ],
+        "much": 0.4,
+        "why": "three fine closed lines behind the jaw: she is not using them"
+      },
+      {
+        "kind": "line",
+        "at": "jaw_right",
+        "off": [
+          0.02,
+          0.024
+        ],
+        "run": [
+          0,
+          0.022,
+          -0.006,
+          -0.022
+        ],
+        "width": 0.004,
+        "colour": [
+          70,
+          112,
+          124
+        ],
+        "much": 0.4
+      },
+      {
+        "kind": "line",
+        "at": "jaw_right",
+        "off": [
+          0.036,
+          0.018
+        ],
+        "run": [
+          0,
+          0.022,
+          -0.006,
+          -0.022
+        ],
+        "width": 0.004,
+        "colour": [
+          70,
+          112,
+          124
+        ],
+        "much": 0.4
+      }
+    ]
+  },
+  "body": {
+    "weight": 25,
+    "shoulders": -0.6,
+    "arms": -0.7,
+    "ribs": -0.5,
+    "bust": -0.2,
+    "waist": -0.6,
+    "belly": -0.7,
+    "hips": -0.3,
+    "thighs": -0.6,
+    "calves": -0.3,
+    "muscle": -0.2
+  },
+  "jewelry": "river pearls on dark thread, none quite round; no metal anywhere on her",
+  "stance": "IdleLookFar",
+  "habit": "IdleLookAround",
+  "light": {
+    "side": "left",
+    "high": "low, no higher than her mouth: a lantern on the wet stones",
+    "warm": "warm, but the palest flame in the house; an orange one turns her gray",
+    "why": "Her nose is flat, her brow is bare and her eyes stand wide, and from the front all that is one pale plate. From low on one side the wide mouth keeps its smile, the lids and cheekbones shine wet, and the fins let the light through."
+  }
+}

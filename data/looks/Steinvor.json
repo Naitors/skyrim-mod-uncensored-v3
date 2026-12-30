@@ -1,0 +1,77 @@
+{
+  "_": "SPOILERS. How Steinvor looks. The rules: expansion-build.md, \"How the eight look\". shape: from -2 to 2 among the women of the same race. body: from -1 to 1. Faces are made on the gaming PC by tools/faces.py, the fixed body by tools/bodies.py.",
+  "outline": "the tallest and the squarest, under a crown cut like a wall",
+  "colour": [
+    126,
+    124,
+    116
+  ],
+  "colour_name": "the castle's own stone, matte, one colour from crown to boots",
+  "hair": "up, close to the head, a braid laid round it, stone like the rest",
+  "signature": "a crown like battlements, one merlon missing",
+  "detail": "a wren's nest behind the battlements, last year's; she stood still long enough. She has not reported it",
+  "age": 30,
+  "height": 1.12,
+  "face": {
+    "races": [
+      "Nord"
+    ],
+    "shape": {
+      "long": 0,
+      "jaw": 2,
+      "chin": 2,
+      "nose_long": -0.5,
+      "nose_wide": 0.5,
+      "nose_hook": -1,
+      "mouth_wide": -1,
+      "lips": -1,
+      "brow_heavy": 2,
+      "brow_arch": -1,
+      "eyes_large": -1,
+      "eyes_apart": 0,
+      "cheekbones": 0.5
+    },
+    "words": "broad and level, all planes; a heavy straight brow; a flat straight nose; a mouth like a line ruled once",
+    "skin": "stone",
+    "eyes": "stone grey, no shine",
+    "brows": "cut, not grown",
+    "lips": "stone",
+    "makeup": "none",
+    "marks": [
+      {
+        "kind": "chisel",
+        "at": "jaw_right",
+        "spread": [
+          0.05,
+          0.06
+        ],
+        "colour": [
+          96,
+          94,
+          88
+        ],
+        "much": 0.35,
+        "why": "the marks of the chisel, never smoothed: he ran out of winter"
+      }
+    ]
+  },
+  "body": {
+    "weight": 75,
+    "shoulders": 0.8,
+    "arms": 0.6,
+    "ribs": 0.8,
+    "bust": 0,
+    "waist": 0.1,
+    "belly": -0.3,
+    "hips": -0.35,
+    "thighs": 0.5,
+    "calves": 0.5,
+    "muscle": 1.0
+  },
+  "light": {
+    "side": "left",
+    "high": "level, and well to the side",
+    "warm": "one low warm lamp, raking",
+    "why": "Stone needs a raking light: from the side every plane of the brow, the jaw and the armor gets its own edge, and the chisel marks show. From the front she would be a gray wall."
+  }
+}

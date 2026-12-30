@@ -1,0 +1,144 @@
+{
+ "_": "SPOILERS. Clothes for those who live and work there, out of other people's mods, by plugin, item name and form number. Nothing of theirs is copied and none of them is a master: the script looks each piece up while the game runs. An outfit is worn only if every piece of it is there. Otherwise she wears her own, as in data/house.json. PC-FINISH.md says how to correct this file on the gaming PC (tools/wardrobe.py does the looking up).",
+ "_fields": {
+  "wish": "true: she puts this on by herself when it is there. false: only when asked, with 'Another outfit, please'.",
+  "confirmed": "false: the number comes from a web page. true: tools/wardrobe.py found it in the installed plugin. Either way the script compares the item's name and refuses anything else.",
+  "measured": "true once tools/look.py fit has looked at it on the gaming PC and found that all of her is there in it. Until then nothing out of another mod goes into the build, however sure its number is. How much skin it shows doesn't matter: he chose it.",
+  "from": "the stage of the castle from which it exists: 1 sheltered, 2 restored, 3 enchanted.",
+  "faces": "which of her three borrowed faces may wear it . made: the same for those made on his PC, written by tools/faces.py check --fit --write; [] means measured, and it sits on none of them. A piece with no shape for a face's race would leave a hole.",
+  "reached": "written by tools/wardrobe.py: the faces that can wear it only thanks to the small plugin tools/reach.py makes on his PC. The game asks for that plugin, and without it she wears her own.",
+  "look": "a word to search for while something is still unknown. a|b: either.",
+  "choose": "false: the pieces are fixed by name, and tools/look.py colours does not pick another one by its color.",
+  "nexus": "the number of the mod on Nexus. needs: another one it needs. build: the one with the shapes for BodySlide. What to know about each is under _mods.",
+  "colour": "whose colors it has to stay inside: data/house.json, colours. dye: true, it is recolored on the gaming PC.",
+  "hem": "frost: tools/dye.py puts rime on the lower edge of the dress, on this PC's own copy of its pictures, and only with allowed.",
+  "allowed": "whether the author of the mod lets people change its files for themselves, as its page says under Permissions and credits. true: yes. false: no, so it is neither dyed nor frosted. null: nobody has read it yet, so no frost.",
+  "unfit": "written by tools/look.py fit --write: faces of hers on which it can't be worn, because a part of her would be missing. misfit: why.",
+  "warn": "written by tools/look.py fit --write, and for made faces by tools/faces.py check --fit --write: what doesn't lie well on which face (0 to 2 borrowed, from 3 on made on his PC). She wears it all the same, and tools/wardrobe.py who puts it on the list for the headset.",
+  "seen": "written by tools/look.py fit --write: the faces it was measured on. Another one in data/house.json, and it has to be measured again.",
+  "dyed_from": "written by tools/dye.py: the pieces as they come, when the ones above are the dyed copies.",
+  "id": "the last six digits, without the load order part. null: not known yet, or not safe to load, and the outfit is left out of the build. was: what it was before.",
+  "keep_own": "written by tools/wardrobe.py own: why she wears her own after all, though the mod is there."
+ },
+ "_mods": [
+  {"nexus": 97185, "name": "Vampire Clothing Expansion", "look": "vampire cloth", "bodyslide": "the groups of its 3BA conversion, 98772, by heimao1075372628", "note": "Women's pieces only, and a long one: not the Mini Dress and not the two with a Red Hood. The conversion is a mod of its own, 98772, and has to win over this one. Its optional spawn files are not needed"},
+  {"nexus": 37589, "name": "The Alchemist's Vestments", "look": "alchemists? vestments?", "not": "cbbe|3ba|bodyslide", "note": "It has the pictures; 39198 has the shapes. Both or neither"},
+  {"nexus": 39198, "name": "The Alchemist's Vestments, CBBE BodySlide version", "look": "alchemists? vestments?.*(cbbe|3ba|bodyslide)", "bodyslide": "search for Alchemist", "note": "Needs 37589 for its pictures"},
+  {"nexus": 175341, "name": "Novice Witch - CBBE 3BA UBE", "look": "novice witch", "bodyslide": "search for Novice Witch, the 3BA one, not UBE", "note": "Second choice. Without its optional hat physics"},
+  {"nexus": 59836, "name": "Craftsmen Outfits - Disciple of Light", "look": "disciples? of light", "bodyslide": "KCO Fisher", "note": "Only the fisher's pieces, whose names begin with Baitspinner's. To be dyed"},
+  {"nexus": 152508, "name": "KCO - Merchantress", "look": "merchantress", "bodyslide": "MCT", "note": "Flagged light, header 1.71. The plain skirt: without its optional file with cloth physics"},
+  {"nexus": 134088, "name": "Common Clothing Expansion", "look": "common clothing exp", "note": "In the mod list already. It was meant for the smith's helpers, but her helper turned out to be a creature that wears nothing, so it is not used"},
+  {"nexus": 98772, "name": "Vampire Clothing and Armor Expansion, 3BA Conversion", "look": "vampire cloth.*3ba|3ba.*vampire cloth", "bodyslide": "Vampire Clothing, the 3BA groups", "note": "Belongs to 97185 and has to win over it. Without it the shapes are for another body"},
+  {"nexus": 30277, "name": "Kozakowy's 1660 Gown UNP CBBE", "look": "1660 gown", "not": "bodyslide", "bodyslide": "nothing by itself: its finished CBBE shapes have no weight slider. 20878 builds better ones", "note": "Version 1.4.2. Its plugin has to win over the one in 20878, which is older and lacks the gold lace collar. It brings hands of its own to hide a seam at the wrist: compare their skin with her face. No headpiece and no hood: her needles sit there"},
+  {"nexus": 20878, "name": "Kozakowy's 1660 Gown, CBBE BodySlide", "look": "1660 gown.*bodyslide", "bodyslide": "search for 1660 Gown", "note": "Only for its shapes. In Mod Organizer it stands so that 30277's plugin wins; if both can't be had, its .esp is hidden there by hand. CBBE, not 3BA: a seam at neck or wrists is a warning, no more"},
+  {"nexus": 67952, "name": "Apachii Maid Armor", "look": "apachii.*maid", "not": "3ba|bodyslide", "note": "The original: pictures and most of the rest. Without its plugin and SPID file that hand maid's dresses to people all over the land, and without its merchant, if the installer lets one choose"},
+  {"nexus": 69613, "name": "Apachii Maid Armor, CBBE 3BA BodySlide with SMP Physics", "look": "apachii.*maid.*(3ba|bodyslide)", "bodyslide": "Elsa Armor and Elsa", "note": "Its copy of Apachii_Maids.esp has to win over the original's. Its skirts want FSMP (57339); without it they stand still, which is no fault. No headband: her horns are there. A full plugin"},
+  {"nexus": 81085, "name": "Wild Witch Outfit", "look": "wild witch", "bodyslide": "search for Wild Witch", "note": "The plugin is most likely ksws03.esp; ksws03_quest.esp belongs to its quest, which is not wanted. The choice without cloth physics, and no hat. Two kinds of robes: the main one"},
+  {"nexus": 50446, "name": "Deze Clothing Set CBBE 3BA", "look": "deze cloth", "not": "unistring", "bodyslide": "only if the measuring says that its finished shapes don't fit", "note": "In the installer: without NPCs, and the normal plugin, or the numbers may be others. It shows some skin, and he chose it: that is no reason to leave it out"},
+  {"nexus": 200350, "name": "The Queen's Gambit", "look": "queens gambit", "bodyslide": "the group for Queen of the Seven II, Standard, for 3BA", "note": "The main file: 3BA, Standard, Vanilla pictures, 2K. Only the dress Queen of the Seven II. No collar and no necklace of its own, or her chain has no place. A user found the lower part of the dress distorted in the version without physics: look at it"},
+  {"nexus": 143980, "name": "Kozakowy's Female Vampire Armor, 3BA", "look": "female vampire armor.*(3ba|ube)", "bodyslide": "Vampire Armor 3BA - Black, Main", "note": "Only when he asks for it. It has two plugins: the standalone one on, the replacer off, because that changes the armor of everybody in the land. Without its boots, which sink into the floor, without its collar, and without the SMP patch"},
+  {"nexus": 95284, "name": "Kozakowy's Female Vampire Armor Replacer", "look": "female vampire armor", "not": "3ba|ube", "note": "The original of 143980: pictures. Its own plugin off"},
+  {"nexus": 164917, "name": "DDV Nocturnal II Robe CBBE 3BA FSMP", "look": "nocturnal.*(robe|3ba)", "bodyslide": "the 3BA ones with Nocturnal II in their name", "note": "Dress and hood only, and the hood without hair and without HDT. Barefoot. Its author allows no changes, so it is never dyed and never touched. Its skirt needs FSMP (57339)"},
+  {"nexus": 57339, "name": "Faster HDT-SMP (FSMP)", "look": "faster hdt smp|fsmp", "note": "Cloth physics. Not in MGO 3.8.8.1, so it is added for the Tallowmound profile only. The stable file (4.1.1), not the 4.2.0 beta, which wants a newer VR Address Library than the one in the list. Frame rate before and after"},
+  {"nexus": 187554, "name": "Silverleaf Dress", "look": "silverleaf", "not": "bhunp|non smp|recolou?r", "bodyslide": "through 191129", "note": "The clothing, not the armor of the same look. Without its two SPID files, which give the dress to two people of the land. In BodySlide no slider that takes a piece of cloth away"},
+  {"nexus": 191129, "name": "Silverleaf Dress, 3BA Non SMP Patch", "look": "silverleaf.*(bhunp|non smp)", "bodyslide": "Silverleaf, for 3BA, without SMP", "note": "The patch for 3BA is among the optional files. The main file is for another body"},
+  {"nexus": 44981, "name": "Imperial Centurion Battle Dress - Evolution", "look": "centurion battle", "not": "3ba|loading|load screen", "bodyslide": "through 52527", "note": "Armor, bracers and boots. Not its winged circlet, shield or swords. It brings a small quest and lines for soldiers into his game. It shows some skin, and he chose it: that is no reason to leave it out"},
+  {"nexus": 52527, "name": "Imperial Centurion Battle Dress - Evolution, 3BA BodySlide", "look": "centurion battle.*3ba", "bodyslide": "the ones with Centurion in their name", "note": "Shapes only. Has to win over 44981"},
+  {"nexus": 156050, "name": "Imperial Centurion, its load screen off", "look": "centurion.*(loading|load screen)", "note": "Goes with 44981, whose load screen otherwise keeps coming up. Loads after it"}
+ ],
+ "Eira": [
+  {"name": "black gown, gold lace", "wish": true, "confirmed": false, "measured": false, "faces": [0, 1, 2], "nexus": 30277, "build": 20878, "pieces": [
+   {"plugin": "Kozakowy1660Gown.esp", "item": "Kozakowy 1660 Gown Black", "id": "001D8E"},
+   {"plugin": "Kozakowy1660Gown.esp", "item": "Kozakowy 1660 Lace Collar Gold", "id": "00332C"}]},
+  {"name": "fine clothes", "wish": false, "confirmed": true, "faces": [0, 1, 2], "pieces": [
+   {"plugin": "Skyrim.esm", "item": "ClothesFineClothes01Variant"}]}
+ ],
+ "Azhkarra": [
+  {"name": "breastplate over a frilled dress", "wish": true, "confirmed": false, "measured": false, "faces": [0, 1], "nexus": 69613, "needs": [67952], "look": "elsa", "colour": "Azhkarra", "choose": false, "dye": true, "note": "The armored maid dress out of Apachii's Maid Armor, and its original. Its black is toned to dark ash-gray. No headdress: her horns and her band sit there.", "pieces": [
+   {"plugin": "Apachii_Maids.esp", "item": "Maid Armor Elsa Cuirass", "id": "002E49"},
+   {"plugin": "Apachii_Maids.esp", "item": "Maid Armor Elsa Collar", "id": "004456"},
+   {"plugin": "Apachii_Maids.esp", "item": "Maid Armor Elsa Gauntlets", "id": "002E4C"},
+   {"plugin": "Apachii_Maids.esp", "item": "Maid Armor Elsa Greaves", "id": "004F70"}]},
+  {"name": "plain dress, white lace bib, dark tights", "wish": false, "confirmed": false, "measured": false, "faces": [0, 1], "nexus": 69613, "needs": [67952], "look": "maid clothing|elsa dress", "colour": "Azhkarra", "choose": false, "dye": true, "note": "The plain dress with a white lace bib and dark tights. Elsa Dress Black is a guess: the PC picks by picture. If none of that mod has it, the black maid outfit under \"was\", shaped by 144137.", "was": [{"plugin": "zzMaidOutfits.esp", "item": "Maid Outfit Black", "id": "000D7D"}], "pieces": [
+   {"plugin": "Apachii_Maids.esp", "item": "Maid Clothing Elsa Dress Black", "id": "002E41"},
+   {"plugin": "Apachii_Maids.esp", "item": "Maid Clothing Elsa Collar", "id": "00445F"},
+   {"plugin": "Apachii_Maids.esp", "item": "Maid Clothing Elsa Shoes", "id": "002E47"}]}
+ ],
+ "Maud": [
+  {"name": "wild witch", "wish": true, "confirmed": false, "measured": false, "faces": [0, 1, 2], "nexus": 81085, "look": "ksws03|wild witch|wicce", "colour": "Maud", "note": "Wild Witch Outfit. The plugin is probably ksws03.esp, the item names are unknown and may begin with Witch or Wicce. Of its two robes the main one. No hat: her crown sits there. Without its cloth physics.", "pieces": [
+   {"plugin": null, "item": "robes", "id": null},
+   {"plugin": null, "item": "cape", "id": null},
+   {"plugin": null, "item": "bracers", "id": null},
+   {"plugin": null, "item": "boots", "id": null}]},
+  {"name": "plain robes", "wish": false, "confirmed": true, "faces": [0, 1, 2], "pieces": [
+   {"plugin": "Skyrim.esm", "item": "ClothesMonkRobes"}]}
+ ],
+ "Gudrun": [
+  {"name": "smith's apron", "wish": true, "confirmed": false, "measured": false, "faces": [0, 1, 2], "nexus": 50446, "pieces": [
+   {"plugin": "ralfetas-deze-clothing.esp", "item": "Deze Blacksmith's Apron", "id": "000BCE"},
+   {"plugin": "ralfetas-deze-clothing.esp", "item": "Deze Blacksmith's Gloves", "id": "000BD0"},
+   {"plugin": "ralfetas-deze-clothing.esp", "item": "Deze Crafter Boots", "id": "000BD2"}]},
+  {"name": "another apron", "wish": false, "confirmed": true, "faces": [0, 1, 2], "pieces": [
+   {"plugin": "Skyrim.esm", "item": "ClothesBlackSmithVariant"}]}
+ ],
+ "Quintilla": [
+  {"name": "maroon leather", "wish": true, "confirmed": false, "measured": false, "faces": [0, 1, 2], "nexus": 200350, "look": "queen of the seven", "colour": "Quintilla", "note": "The maroon leather dress Queen of the Seven II, in its standard 3BA build. Her neck stays bare for the chain: no collar, no necklace of theirs.", "pieces": [
+   {"plugin": null, "item": "dress", "id": null}]},
+  {"name": "black armor", "wish": false, "confirmed": false, "measured": false, "faces": [0, 1, 2], "nexus": 143980, "needs": [95284], "look": "female vampire armor|kozakowy.*vampire", "choose": false, "note": "The black one out of 143980 and its original, 95284. Only when he asks. Its standalone plugin, with the replacer switched off, or every vampire in the game changes clothes. Without its boots, which sink into the floor: her own stay on. Without its collar, for the chain. No helmet: her comb sits there.", "pieces": [
+   {"plugin": null, "item": "corset and pants", "id": null}, {"plugin": null, "item": "bracers", "id": null}, {"plugin": null, "item": "skirt", "id": null}]}
+ ],
+ "Linn": [
+  {"name": "dark robe, hood up", "wish": true, "confirmed": false, "measured": false, "faces": [0, 1, 2], "nexus": 164917, "needs": [57339], "allowed": false, "look": "nocturnal|ddv", "still": true, "note": "Nocturnal II Robe, barefoot, with the hood: her fins rise through it. If they cut through the cloth where they shouldn't, leave the hood out. Its author forbids changing the files, so it is never dyed: the aqua is her own wash, her skin and her light. It needs Faster HDT-SMP, on this game the VR build 57339.", "pieces": [
+   {"plugin": null, "item": "robe", "id": null}, {"plugin": null, "item": "hood", "id": null}]},
+  {"name": "blue robe", "wish": true, "confirmed": false, "measured": false, "faces": [0, 1, 2], "look": "robe", "colour": "Linn", "note": "The fallback: a blue robe out of Mage Clothing Expansion.esp. Its names tell no color and several share one name, so tools/look.py colours picks the bluest by its picture and writes down number and name.", "pieces": [
+   {"plugin": "Mage Clothing Expansion.esp", "item": null, "id": null}]}
+ ],
+ "Isveig": [
+  {"name": "silver leaves", "wish": true, "confirmed": false, "measured": false, "faces": [0, 1, 2], "from": 3, "nexus": 187554, "needs": [191129], "hem": "frost", "allowed": null, "look": "silverleaf", "colour": "Isveig", "note": "Silverleaf Dress and its 3BA patch without cloth physics, which is an optional file of 191129 (the main one is for another body). Without its two files that hand it out to other people. Only once the castle is whole: until then the wedding dress nobody came back for is part of the story, and so are the lines about it.", "pieces": [
+   {"plugin": null, "item": "dress", "id": null}]},
+  {"name": "robes, folded away since", "wish": false, "confirmed": true, "faces": [0, 1, 2], "pieces": [
+   {"plugin": "Skyrim.esm", "item": "ClothesMonkRobesColorGrey"}, {"plugin": "Skyrim.esm", "item": "ClothesWeddingSandals"}]}
+ ],
+ "Steinvor": [
+  {"name": "centurion's battle dress", "wish": true, "confirmed": false, "measured": false, "faces": [0, 1, 2], "nexus": 44981, "build": 52527, "look": "imperial centurion|centurion battle", "note": "Imperial Centurion Battle Dress - Evolution and its 3BA fit, with its bracers, without the winged headpiece, the shield and the sword: her crown is all she has on her head. If its own boots aren't heavy and flat, leave them out and the carved Nordic ones stay on. Nothing on it may swing. It brings a quest and a load screen that stays: 156050 stops that one.", "pieces": [
+   {"plugin": "Imperial Centurion Battle Dress Evolution.esp", "item": "Imperial Centurion Armor", "id": "000D65"},
+   {"plugin": "Imperial Centurion Battle Dress Evolution.esp", "item": "Imperial Centurion Bracelet", "id": "0012CB"},
+   {"plugin": "Imperial Centurion Battle Dress Evolution.esp", "item": "Imperial Centurion Boots", "id": "001D94"}]},
+  {"name": "the same, damaged", "wish": false, "confirmed": false, "measured": false, "faces": [0, 1, 2], "nexus": 44981, "build": 52527, "look": "imperial centurion|centurion battle", "note": "Its damaged version. The bracers and the boots as above.", "pieces": [
+   {"plugin": "Imperial Centurion Battle Dress Evolution.esp", "item": "Imperial Centurion Damaged Armor", "id": "000D64"},
+   {"plugin": "Imperial Centurion Battle Dress Evolution.esp", "item": "Imperial Centurion Damaged Bracelet", "id": "0012C8"},
+   {"plugin": "Imperial Centurion Battle Dress Evolution.esp", "item": "Imperial Centurion Damaged Boots", "id": "001D95"}]}
+ ],
+ "Hem": [
+  {"name": "merchantress, with its collar", "wish": true, "confirmed": false, "measured": false, "faces": [0], "nexus": 152508, "look": "merchantress", "colour": "Eira", "note": "KCO - Merchantress. The color nearest Eira's black and gold, with its collar, the plain skirt and not the HDT one. The senior one wears a piece more.", "pieces": [
+   {"plugin": null, "item": "dress", "id": null}, {"plugin": null, "item": "collar", "id": null}, {"plugin": null, "item": "boots", "id": null}, {"plugin": null, "item": "gloves", "id": null}]}
+ ],
+ "Aslaug": [
+  {"name": "alchemist's vestments", "wish": true, "confirmed": false, "measured": false, "faces": [0], "nexus": 39198, "needs": [37589], "look": "alchemists vestments|alchemist vestments", "colour": "Maud", "note": "The Alchemist's Vestments, the original mod and its CBBE BodySlide version. The senior one wears a piece more.", "pieces": [
+   {"plugin": null, "item": "robes", "id": null}, {"plugin": null, "item": "boots", "id": null}, {"plugin": null, "item": "gloves", "id": null}]},
+  {"name": "novice witch, with the hat", "wish": true, "confirmed": false, "measured": false, "faces": [0], "nexus": 175341, "look": "novice witch", "colour": "Maud", "note": "Novice Witch, second choice. With the hat: her mistress wears none.", "pieces": [
+   {"plugin": null, "item": "dress", "id": null}, {"plugin": null, "item": "hat", "id": null}, {"plugin": null, "item": "boots", "id": null}, {"plugin": null, "item": "gloves", "id": null}]}
+ ],
+ "Tove": [
+  {"name": "alchemist's vestments", "wish": true, "confirmed": false, "measured": false, "faces": [0], "nexus": 39198, "needs": [37589], "look": "alchemists vestments|alchemist vestments", "colour": "Maud", "note": "The same as Aslaug's, without the gloves.", "pieces": [
+   {"plugin": null, "item": "robes", "id": null}, {"plugin": null, "item": "boots", "id": null}]},
+  {"name": "novice witch, with the hat", "wish": true, "confirmed": false, "measured": false, "faces": [0], "nexus": 175341, "look": "novice witch", "colour": "Maud", "note": "The same as Aslaug's, without the gloves, and with the hat.", "pieces": [
+   {"plugin": null, "item": "dress", "id": null}, {"plugin": null, "item": "hat", "id": null}, {"plugin": null, "item": "boots", "id": null}]}
+ ],
+ "Tuck": [
+  {"name": "merchantress, with its collar", "wish": true, "confirmed": false, "measured": false, "faces": [0], "nexus": 152508, "look": "merchantress", "colour": "Eira", "note": "The same as Hem's, without the gloves.", "pieces": [
+   {"plugin": null, "item": "dress", "id": null}, {"plugin": null, "item": "collar", "id": null}, {"plugin": null, "item": "boots", "id": null}]}
+ ],
+ "Berrit": [
+  {"name": "vampire clothing", "wish": true, "confirmed": false, "measured": false, "faces": [0], "nexus": 97185, "needs": [98772], "look": "vampire cloth", "colour": "Quintilla", "note": "Vampire Clothing Expansion and one of its 3BA conversions. Women's pieces only, and plainer than what Quintilla has on. The senior one wears a piece more.", "pieces": [
+   {"plugin": null, "item": "dress", "id": null}, {"plugin": null, "item": "boots", "id": null}, {"plugin": null, "item": "gloves", "id": null}]}
+ ],
+ "Halla": [
+  {"name": "vampire clothing", "wish": true, "confirmed": false, "measured": false, "faces": [0], "nexus": 97185, "needs": [98772], "look": "vampire cloth", "colour": "Quintilla", "note": "The same as Berrit's, without the gloves.", "pieces": [
+   {"plugin": null, "item": "dress", "id": null}, {"plugin": null, "item": "boots", "id": null}]}
+ ],
+ "Drift": [
+  {"name": "fisher's outfit", "wish": true, "confirmed": false, "measured": false, "faces": [0], "nexus": 59836, "look": "fisher|baitspinner", "colour": "Linn", "dye": true, "note": "Kreiste's Fisher outfit, dyed in Linn's blues and greens by tools/dye.py. She is a spirit and needs none, but the shape of her is a woman's, so she may have it.", "pieces": [
+   {"plugin": null, "item": "dress", "id": null}, {"plugin": null, "item": "boots", "id": null}]}
+ ]
+}

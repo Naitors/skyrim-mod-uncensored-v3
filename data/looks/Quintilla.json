@@ -1,0 +1,79 @@
+{
+  "_": "SPOILERS. How Quintilla looks. The rules: expansion-build.md, \"How the eight look\". shape: from -2 to 2 among the women of the same race. body: from -1 to 1. Faces are made on the gaming PC by tools/faces.py, the fixed body by tools/bodies.py.",
+  "outline": "the longest bare neck in the house under a tall jet comb",
+  "colour": [
+    92,
+    22,
+    30
+  ],
+  "colour_name": "maroon",
+  "hair": "black, piled high, two curls left at the neck",
+  "signature": "the tall comb of jet lace, set with garnets",
+  "detail": "the last pin in her hair is a small silver corkscrew",
+  "age": 30,
+  "height": 1.03,
+  "face": {
+    "races": [
+      "Imperial"
+    ],
+    "shape": {
+      "long": 1,
+      "jaw": -1.5,
+      "chin": 0.5,
+      "nose_long": 1.5,
+      "nose_wide": -1,
+      "nose_hook": 1.5,
+      "mouth_wide": -0.5,
+      "lips": 1,
+      "brow_heavy": -0.5,
+      "brow_arch": 2,
+      "eyes_large": 0.5,
+      "eyes_apart": -0.5,
+      "cheekbones": 1
+    },
+    "words": "long and elegant; a thin Roman nose; a narrow jaw; one brow a little higher than the other, always; never gaunt",
+    "skin": "alabaster, smooth",
+    "eyes": "crimson, amused",
+    "brows": "black, plucked thin, high arches",
+    "lips": "dark, nearly black red",
+    "makeup": "smoke at the lids, dark lips, and nothing by accident",
+    "marks": [
+      {
+        "kind": "mole",
+        "at": "cheek_right",
+        "off": [
+          -0.01,
+          -0.035
+        ],
+        "size": 0.0065,
+        "colour": [
+          34,
+          18,
+          20
+        ],
+        "much": 0.9,
+        "why": "a beauty mark, put there by hand; it is never quite in the same place, and nobody mentions it"
+      }
+    ]
+  },
+  "body": {
+    "weight": 35,
+    "shoulders": -0.1,
+    "arms": -0.5,
+    "ribs": -0.2,
+    "bust": 0.2,
+    "waist": -0.6,
+    "belly": -0.6,
+    "hips": 0.2,
+    "thighs": -0.1,
+    "calves": 0,
+    "muscle": -0.3
+  },
+  "jewelry": "one fine silver chain and a red stone, on a bare neck",
+  "light": {
+    "side": "right",
+    "high": "at her collarbone",
+    "warm": "warm and small: one candle, never the hearth",
+    "why": "Low on her right, it finds the chain and the red stone first, cuts the Roman nose out of the dark from below and leaves the brow in shadow. When she turns her head the red stones in the comb wake one after another."
+  }
+}

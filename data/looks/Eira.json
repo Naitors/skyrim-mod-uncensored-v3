@@ -1,0 +1,61 @@
+{
+  "_": "SPOILERS. How Eira looks. The rules: expansion-build.md, \"How the eight look\". shape: from -2 to 2 among the women of the same race. body: from -1 to 1. Faces are made on the gaming PC by tools/faces.py, the fixed body by tools/bodies.py.",
+  "outline": "a narrow dark column; two long needles crossed in a gold X behind a low knot",
+  "colour": [
+    24,
+    22,
+    24
+  ],
+  "colour_name": "black, with gold",
+  "hair": "black, smooth, one low knot, not a strand loose",
+  "signature": "two long gold needles, crossed through the knot",
+  "detail": "a gold thread through her right earlobe where others wear a ring, and the needle is still on it",
+  "age": 30,
+  "height": 1.0,
+  "face": {
+    "races": [
+      "Breton"
+    ],
+    "shape": {
+      "long": 1.5,
+      "jaw": -1,
+      "chin": -0.5,
+      "nose_long": 0.5,
+      "nose_wide": -1.5,
+      "nose_hook": 0,
+      "mouth_wide": -1,
+      "lips": -0.5,
+      "brow_heavy": -1,
+      "brow_arch": 0.5,
+      "eyes_large": -0.5,
+      "eyes_apart": 0.5,
+      "cheekbones": -0.5
+    },
+    "words": "a long fine oval; a narrow straight nose; a small exact mouth; thin high brows; she looks down at what is in front of her",
+    "skin": "very pale, even, without a mark on it",
+    "eyes": "pale grey-green under heavy lids",
+    "brows": "black, thin, high",
+    "lips": "bone rose, matte",
+    "makeup": "one fine dark line along the upper lid, drawn by a steady hand",
+    "marks": []
+  },
+  "body": {
+    "weight": 45,
+    "shoulders": -0.2,
+    "arms": -0.1,
+    "ribs": -0.4,
+    "bust": -0.2,
+    "waist": -0.3,
+    "belly": -0.5,
+    "hips": 0,
+    "thighs": -0.2,
+    "calves": -0.2,
+    "muscle": -0.1
+  },
+  "light": {
+    "side": "right",
+    "high": "level with her brow",
+    "warm": "warm, one candle",
+    "why": "The lamp low on her right draws the long oval, runs along the needle behind her head, and finds the thread in her ear."
+  }
+}

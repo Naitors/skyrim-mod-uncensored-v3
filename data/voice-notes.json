@@ -1,0 +1,3351 @@
+{
+ "_": "SPOILERS: how every spoken line is meant (mood, pace, volume), written by hand for that very line and keyed by its exact text. If two people say the same words: \"Eira: the words\". where: from where, if not from right here (the names in data/voices.json). The words for pace and volume are in there too; no others are known.",
+ "notes": {
+  "Lights out as you go. Dark keeps them down. It's on the plan.": {
+   "mood": "Briefing on the move. Short. The plan does the talking.",
+   "pace": "brisk",
+   "volume": "raised"
+  },
+  "Next one. Put it out.": {
+   "mood": "Points. Next. No heat in it. Carries the length of the hall.",
+   "pace": "brisk",
+   "volume": "raised"
+  },
+  "Hold the line. It's a tomb. Nothing in it is in a hurry.": {
+   "mood": "Steadying them. Flat. The stone does the carrying, not the lungs.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "There, now. Somebody's lit the hall. Isn't that nice.": {
+   "mood": "To a sleeping room, cloth in hand. Pleased for all of them.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You kept the count.": {
+   "mood": "That's the thanks. Four words. He'd not say it twice.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "He's in a mood tonight, isn't he. Did he do the looking?": {
+   "mood": "Nods at the stone box. Old friends. Knows the answer already.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "It's all in the book. I put it better there. I had time to cross things out.": {
+   "mood": "Easier written down. Little stop, then 'I had time'. Dry.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I only came for the corner. It's a good corner. No draft.": {
+   "mood": "Making it easy for you. The corner's the excuse.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Sixty-one years. You'd think I'd have asked one of them what it's like.": {
+   "mood": "Leaning on the wall, reckoning back. Mild regret, no more than that.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Haldrek's got a look about him. Has somebody been feeding him?": {
+   "mood": "Looks him up and down. Suspicious, which is how he's fond.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You needn't say anything. I never did. They seem to prefer it.": {
+   "mood": "Room for you to be quiet in. Then nods at them.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Take your time. I've brought a blanket.": {
+   "mood": "Sitting down to wait. No hurry in it anywhere.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Well. I'll start with the gallery, then. You've missed a bit.": {
+   "mood": "Broom already in hand. 'Missed a bit' is dry, and quite happy.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Quite right. No, quite right. I'd have done the same. I'll see myself out.": {
+   "mood": "Means it both times. Hat on. You're not to feel bad.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Look at that. Every light burning. Every one of them at peace.": {
+   "mood": "Look, lads, and be glad. Moved, and in no doubt whatever.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Arkay keep you all. Someone has been so very kind to you.": {
+   "mood": "A blessing for sleepers, one hand up. 'Kind' is his thanks.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Come away, lads. We're finished here. There was never anything to do.": {
+   "mood": "Calling them home, gently. It still reaches the lad at the back.",
+   "pace": "slow",
+   "volume": "raised"
+  },
+  "Everyone in those niches is my work. I don't say so in front of them. It makes the Brunns stand oddly.": {
+   "mood": "Pins in. Proud of them all. Nearer for 'in front of them'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Haldrek's neck. Nine times. He bows to robbers. I've stopped asking why and started buying thread.": {
+   "mood": "Eyes on the needle. Counting, not cross. A beat after 'why'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Sigga is my best seam. That's why she's slow to rise. I told her not to rush it, and she never has.": {
+   "mood": "Thumb along a favorite seam. In no hurry, like her.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "People ask me which Brunn is which. I know. I did them both. I shan't say. It would get back to them.": {
+   "mood": "Tucked away safe. 'I know' very light. Lips shut after it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I'm mostly original. I was careful with the hands.": {
+   "mood": "Offhand. A small look at her own hands before 'careful'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "His lordship was nine days a Jarl and then mine. He complained about the linen. He's still in it.": {
+   "mood": "Flat and fond. Bite the thread. Then: 'He's still in it.'",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "\"Nothing I make is ever needed twice\", I used to say. Then you moved in and started climbing about on cliffs.": {
+   "mood": "Quoting herself, a bit worn. Brightens at the brambles.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The jar of buttons is in order. No, you can't see the order. That's what makes it a good one.": {
+   "mood": "Sorting as she talks. 'A good one' closes like a lid.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It's a dry cold, this far north. It's very good for my work. For you I've lined the cuffs.": {
+   "mood": "Shop talk, turning your cuff over. The last bit's the present.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The long sleeves? I don't show my seams to just anybody.": {
+   "mood": "A gentle no. Sleeve tugged down. Sewing goes on.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The finished don't wear things out. You do. You've no idea how restful that is.": {
+   "mood": "Three sentences, three stitches. Envy, neatly hemmed. Rest on 'restful'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "She irons. I've never seen ironing done in anger before. The results are very good.": {
+   "mood": "Judging the ironing. Full marks. Real interest in 'anger'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She asked if I do alterations. I said, for the living and the finished. She said she'd have to think which.": {
+   "mood": "Repeating it exactly. Small stop before 'which'. Nothing added.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She shouts so the hammer will hear her. I think it's sweet.": {
+   "mood": "Tender about the noise. Needle held still till it's over.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She only listens to a room for a moment and then she knows where everyone is standing. I've never had to thread a needle for her. She does it by the smell of the wax.": {
+   "mood": "One craft admiring another. Very slightly put out by the wax.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Everything of hers drips. I've put down towels. I've never had anyone to make towels for.": {
+   "mood": "Starts as a grumble. By the last towel she's happy.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Haldrek asked for a higher collar. That is, he looked at one, and then he bowed. I'm cutting it tonight.": {
+   "mood": "Unpicking the word 'asked' to get it right. Fond of him.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "His lordship says his cuffs are a hair short. They are. He was breathing in at the time. It turned out to matter.": {
+   "mood": "Measuring him fairly. Stop after 'at the time'. Then bone dry.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The man with the broom has a very good seam down one side of his luck. I'd love to know who did it.": {
+   "mood": "Professional envy. Squinting along a seam nobody else can see.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The ribbon held. I thought it would. I unpicked it before they woke. No need for them to know.": {
+   "mood": "Thread wound up, secret kept. Kind, a touch smug.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Your cuff was going. It isn't now.": {
+   "mood": "Already snipping the end. Two short stitches. Doesn't look up.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "There's a hat on Haldrek's rack. It's from me. He knows the hand. He's been standing next to it.": {
+   "mood": "Shy. Said into the workbasket. The last sentence gets away from her.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Your leathers. I've doubled the elbows. I'll want to see them come home torn.": {
+   "mood": "Brisk, to cover it. 'Come home' matters more than 'torn'.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Your hand's warm. Leave it a moment. I'm noting it.": {
+   "mood": "Quite still. Noting it down inside. Pause after 'moment'.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Careful of the pins. Not for my sake.": {
+   "mood": "Light warning, hand not taken back. The second half's softer.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "That shoulder has lifted a great many people. Mine, not yours. Thank you.": {
+   "mood": "Caught off guard. 'Mm', then the trade, then plain thanks.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "There. Don't move. It's the only seam I know that wants two people.": {
+   "mood": "Bent over one last stitch, near and sure. Nothing hurried.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You've been sitting with the others. I can tell by your elbows. You come back with more to mend.": {
+   "mood": "Checking you over. 'Good' is honest. Then back to business.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Nobody's been hurt under this roof for some time. I notice, you know. I'm the one who'd have had the mending.": {
+   "mood": "Nearly a grievance. She misses the mending. She's glad, really.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Mind the pins.": {
+   "mood": "It's a hello, round the last pin. No alarm in it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "He enclosed a stoat. It's very bad. I've fixed it. I'm keeping it.": {
+   "mood": "Pained by another's stitching. A beat. Then the stoat's hers.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I've been called worse. I've been called \"remains\".": {
+   "mood": "Unbothered. Lay 'remains' down between two fingers.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I asked him to shut the door so I could get on. Then I sat down for a moment. I was the one on the left. You looked straight at me. You've very polite eyes.": {
+   "mood": "A small old secret, unpicked at last. Warm on 'polite'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You sleep like the finished do. All at once. I checked twice. Then I mended your sleeve.": {
+   "mood": "Morning, near the pillow. Matter of fact. 'Twice' is the tender bit.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I've let out your belt a notch. Don't argue. It's a supper.": {
+   "mood": "Smiling round the table. 'Don't argue' like a tape pulled tight.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Come here and stand straight. I want to look at something.": {
+   "mood": "Casual. The needle's been put down, and one can tell.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "That's the kindest thing anyone has promised me in four thousand years.": {
+   "mood": "Very still, so nothing spills. No weight on the four thousand.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "There.": {
+   "mood": "Her word for a finished stitch. This one's for keeps.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You're very well put together. Whoever did you took their time.": {
+   "mood": "Reading you like good cloth. Unhurried over 'took their time'.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "It's my best. The subject hardly breathed.": {
+   "mood": "Modest about the work. Tiny rest. The patient subject's herself.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "The Brunns'. Or mine. One of us taught the other. We've agreed not to settle it.": {
+   "mood": "Still sewing, half humming. Leave the end of it untied.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Mm? Are you torn? No? Then go back to bed, dear. So shall I.": {
+   "mood": "Asleep, pins out for once. Feeling about for a torn edge.",
+   "pace": "slow",
+   "volume": "low"
+  },
+  "I've left a table under the thread. It depends where you start.": {
+   "mood": "Not looking up. Perfectly serious. Unpicks it, hands it back.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You shout at the hammer.": {
+   "mood": "Only remarking, kindly, round one pin.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Mine never answer back either. I find a soft voice does it.": {
+   "mood": "Comparing trades across the table. Let 'soft' be soft.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Is he in?": {
+   "mood": "Sitting up. Needle already threaded, just in case.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Is he torn?": {
+   "mood": "Far too hopeful. The way others ask if he's hungry.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Hold still, dear.": {
+   "mood": "Pins ready. Said to thousands, and they all did.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Yes. A little less of it.": {
+   "mood": "Patient. Easing one shoulder down with a finger.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It holds two things together that were happy apart.": {
+   "mood": "Answering properly, as to anybody who really asked. A rest before 'happy'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "And then they find they like it.": {
+   "mood": "The bit she likes. Slower, and pulled gently tight.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Honey.": {
+   "mood": "One word. She looked first, to have it right.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Warm. About as warm as that chair by the fire.": {
+   "mood": "Matching a color for someone who can't see it. Exact. Gentle.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You've a thread loose.": {
+   "mood": "Itching to fix it. Hands kept in her lap. Just.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I can tell. They were in a hurry.": {
+   "mood": "Sorry for the gown. Quietly severe about the hurry.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You did. For the Jarl's burying.": {
+   "mood": "Handing somebody back her own good work. No fuss.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Sit down, dear. You're free.": {
+   "mood": "Smoothing it flat. A beat before 'You're free'. No fussing, anybody.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Your doorman bows to the enemy. I have explained flanking to him. He bowed.": {
+   "mood": "Report it flat. Halt before 'He bowed'. Add nothing.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Nine days a Jarl. In the Deadlands we would call that a lunch.": {
+   "mood": "State the figure. Dismiss him with 'lunch'. Do not smile.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The twice-buried one takes eight seconds to stand. Three, for soup. I have recommended the soup be made a standing order.": {
+   "mood": "Read out the times. Respect the soup. Do not soften it.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The Kyn keep their word. It is the only true thing mortals have ever said of us. I would like you to remember it was a lawyer who found a use for it.": {
+   "mood": "Stand straight. This one is true. Let 'lawyer' take the blame.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The cupboard and I have said what we had to say to each other.": {
+   "mood": "Close the matter. Shut the door on it. Give no details.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The dust has been driven from the north wall. It will regroup.": {
+   "mood": "Announce the victory. Halt. Warn of the next attack.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I am told a cook should taste. I have tasted. The turnip is a craven vegetable.": {
+   "mood": "Pass sentence on the turnip. Weigh 'craven'. Hear no appeal.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You keep nine keys and use one. I have hung the others by size. You are welcome to thank me. You may not.": {
+   "mood": "Present the keys. Grant permission. Withdraw it in the same tone.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "It is colder than the Deadlands and there is less to burn. I approve. A cold floor keeps its discipline.": {
+   "mood": "Approve of the floor as you would of a good recruit.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Put it in the basket. I will put it where it goes. I will form opinions about what you own.": {
+   "mood": "Take charge of the basket. Give 'opinions' its full weight.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The seamstress is the only one in this castle who finishes things.": {
+   "mood": "Commend her. One sentence. Do not repeat it.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The witch drips. On purpose, I think.": {
+   "mood": "File the charge. Halt. Add the motive, a shade lower.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The smith shouts. It is the first sensible noise I have heard within these walls.": {
+   "mood": "Approve of the noise. Keep the relief out of it. Nearly.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The tenant leaves glasses. One to a room. I have counted the rooms.": {
+   "mood": "Count the offences. A full stop each. Do not hurry.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "There are footprints. Wet. Barefoot. They begin in the middle of the room.": {
+   "mood": "Give the evidence in order. Let the last item disturb you.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The doorman has held one post for four thousand years and never asked to be relieved. I have shown him a salute. He bows it.": {
+   "mood": "Honor the post. Report the last bow without any hope left.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The Jarl complains of the draft. I have inspected the draft. It is within tolerance.": {
+   "mood": "Inspect. Conclude. Show sympathy to neither party.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The sweeper. He was in the path of a swinging blade. He stopped to look at a moth. I have written to the Gate of Ash to ask what he is.": {
+   "mood": "Reconstruct the incident. Be baffled. Hide it behind procedure.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I put a thing back where it belongs last night. It went off again. That is outside my terms.": {
+   "mood": "Submit the mystery. Deny the department. Be annoyed at nobody.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You will eat it. It is in the contract. It is the only clause I wrote.": {
+   "mood": "Order him to eat. Admit 'I wrote' without slowing down.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Your boots are by the bed. I can see myself in them. I looked well.": {
+   "mood": "Present boots. Report the reflection as a finding. No vanity.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You may.": {
+   "mood": "Grant it. Two words. Do not look at the hand.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "That is my sword arm. It has not been held before. Continue.": {
+   "mood": "Hold position. State the facts. A beat. Then order: 'Continue.'",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Your hands are cold. It is not a complaint. It is a report.": {
+   "mood": "Report. Do not complain. Do not move away either.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "So this is what it's for. I had wondered.": {
+   "mood": "Put down the report. Admit it. Eyes front.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Your attention is divided among the household. I have drawn up a rota. I will not show it to you.": {
+   "mood": "Announce the rota. Deny him the rota. Chin up throughout.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Your traps are wound and your door is shut. I was hoping to be annoyed.": {
+   "mood": "Confirm all secure. Regret it, very slightly.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Warden. Boots.": {
+   "mood": "Greet him. Look down. Two words, two halts.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I have read the pamphlet twice. Four is accurate.": {
+   "mood": "Be fair to the pamphlet. Concede one point. No more.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Six of them. \"One Daedra.\" I was in the next room with a duster. I have never been so insulted by a number.": {
+   "mood": "Lodge the protest. Burn underneath. Strike on 'number'.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "You understand I can leave.": {
+   "mood": "Put it on record. Look at him. Wait.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Habit.": {
+   "mood": "One word. Do not explain it. Do not permit questions.",
+   "pace": "even",
+   "volume": "quiet"
+  },
+  "You snore in two voices. I stood between them. You are welcome.": {
+   "mood": "Give the morning report. Include the guard. Omit the reason.",
+   "pace": "even",
+   "volume": "quiet"
+  },
+  "To good order. And to whoever is untidy enough to need it.": {
+   "mood": "Small parade ground. Glass level. Thaw only at 'need it'.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "With me, Warden. This will not take long.": {
+   "mood": "March him off, quietly. It will take longer. Do not say so.",
+   "pace": "even",
+   "volume": "quiet"
+  },
+  "An observation. The pact covers your chambers. It does not cover what I think of you. That I do on my own time.": {
+   "mood": "Separate the two accounts. Deliver 'my own time' straight at him.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Two. Excessive. I like it.": {
+   "mood": "Assess the moons. Disapprove. Reverse the finding.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "...Yes. That one.": {
+   "mood": "Be caught out. Recover by the second sentence. Barely.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I'll keep it sharp. You keep it.": {
+   "mood": "Swear it. Few words. Hand still on the grip.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Clause five. ...No. I struck it. Say it again.": {
+   "mood": "Object. Halt. Withdraw it. Then ask, and call it an order.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Then it's like ours, with less screaming.": {
+   "mood": "Compare the skies. Be almost homesick. Throw 'screaming' away.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Then say it properly. Again. Good.": {
+   "mood": "Drill him in the name. Keep 'Good' for yourself.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Nothing. The pact says what I owe the house. Nobody wrote this part down. That is why it's mine.": {
+   "mood": "Give no order here. Go slowly. Stand on 'mine'.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You signed the line. I watched you find it.": {
+   "mood": "Give credit where it is due. Get shorter, not softer.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "I am awake. I am always awake. Go to bed. I made it this morning and it has not been used.": {
+   "mood": "On watch. Keep it down. Make 'nothing will' a vow.",
+   "pace": "even",
+   "volume": "quiet"
+  },
+  "You have left thread on the table.": {
+   "mood": "Open the inquiry. One thread. Treat it as contraband.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I am a soldier.": {
+   "mood": "Correct her. Do not grip the duster.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "It is a short weapon. I have used shorter.": {
+   "mood": "Defend the duster. It has seen service. Say so flatly.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You have left a glass in the stillroom. And the smithy. And on the Jarl.": {
+   "mood": "Read three charges. Halt between them. Keep the Jarl for last.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "They were uneven.": {
+   "mood": "Justify the wicks. Three words. No regret.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You are dripping on the flagstones.": {
+   "mood": "Draw her attention to the floor. Expect results.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "That was not a question.": {
+   "mood": "Restore order. Fail. Keep the same face.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The Jarl has added a complaint.": {
+   "mood": "Announce it to the room. You have just read the stone.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "It does not say. It says \"her\".": {
+   "mood": "Quote exactly. A beat before 'her'. Suspect everyone present.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I am standing at attention.": {
+   "mood": "State the obvious. Do not move the jaw.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "It is the same apron. It is cleaner than when you were born.": {
+   "mood": "Defend the apron. Land on 'born'. Do not follow through.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "It was a date.": {
+   "mood": "Deny the joke. It was a joke. Deny it.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Who has moved the broom?": {
+   "mood": "Halt everyone. No need for volume. A broom has moved.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "It is one finger from its place.": {
+   "mood": "Produce the measurement. Allow no defence.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Someone has folded my map.": {
+   "mood": "Address the whole room. Know perfectly well who.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "And?": {
+   "mood": "Demand the rest. Be curious against your own orders.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Is the floor wet?": {
+   "mood": "Ask. Already know. Reach for the mop.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "Fetch the mop. No. I will fetch the mop.": {
+   "mood": "Give the order. Halt. Trust nobody. Go yourself.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "They held. They always hold.": {
+   "mood": "Toast them as one garrison toasts another. Second sentence lower.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "She is already on her feet, with a plate in each hand.": {
+   "mood": "Report the movement as it happens. Hands full. Do not stop.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "...I know where everything goes.": {
+   "mood": "Stand down. Almost. Let the silence before it be heard.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I can't see. I can see whatever a flame of mine can see. It comes to much the same, only warmer and lower down.": {
+   "mood": "Chatting to the wick as much as to you, love. Easy.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Sallow and Daughter. I'm the Daughter. So was my mother. Nobody's ever met Sallow.": {
+   "mood": "Shop patter, said a thousand times. Lean in for Sallow.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Every candle in this castle is ours, bar one. The ninth isn't mine. I tried looking through it once. I shan't again.": {
+   "mood": "Merry till 'bar one'. Then puts the lid back on, gently.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "One of the Brunns hums flat. I can see it in the flame nearest him. It winces.": {
+   "mood": "Thoroughly enjoying not saying. Let him stew, love.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I've never seen his lordship. Nobody's ever lit him properly. I expect that's most of what's wrong with him.": {
+   "mood": "Sorry for the old misery. Puts it all down to lighting.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "That's not tallow. Well. It's a tallow.": {
+   "mood": "Breezy. 'Well' is a look sideways. Don't you dare explain.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Wax remembers. Tallow only holds a grudge.": {
+   "mood": "One of Mother's sayings. Goes dark at 'grudge', stays cheerful.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You have to tell the bees things. I told them you'd moved in. They want to know if you're staying. They've asked twice.": {
+   "mood": "It's the bees asking, mind, not her. Linger on 'twice'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Tallow burns slow when it's this cold, and I see further by it. There's a whole sea out there. Nobody said. You'd think somebody would mention a thing that size.": {
+   "mood": "Looking out of a flame, miles off. Real wonder. No teasing.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "She's the only one here who looks the same in the dark, I expect.": {
+   "mood": "A compliment, love, and quite sure it's a nice one.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She trims my wicks when she thinks I'm not looking. I'm always looking.": {
+   "mood": "Caught her at it. Chuckle kept well under 'always'.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Not one candle in that cellar. I don't like a room I can't see into. I leave one on her step. She puts it out. We understand each other.": {
+   "mood": "Two neighbors and a fence. Ends on a respectful nod.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The smith thinks I can't tell when she's been in. Every flame in the place stands up straight.": {
+   "mood": "Telling tales on a ghost, who'd only be flattered.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "She put out my work candle with her sleeve and didn't notice. I was offended for a week. I quite like her.": {
+   "mood": "Outraged for one whole sentence, love. Then not a bit.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Haldrek bows to my candles when he thinks they're nobody. I bow them back. It takes a bit of a draft.": {
+   "mood": "A sweet secret about two shy parties, one of them wax.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "His lordship tells the ceiling he's cold. I put one on his sill once. He said it was the wrong sort of warm.": {
+   "mood": "Clucking, as over a bad eater. Shrugs at 'warm'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The sweeper walked past eleven of mine last night and not one of them flickered. I'd have that looked at, if I were anybody.": {
+   "mood": "Easy as you like. One cold spot before 'I'd have that'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I put my thumb down on that one last night and they never even looked round. They think it's the wind. It's always the wind with them.": {
+   "mood": "Thumb still warm from it. Pitying them, more or less.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "There's a bottle on the shelf by my door with your name on it. In cord. I don't do letters.": {
+   "mood": "Fussing with the shelf. 'Your cord' is the fond bit.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You put out Four and then stood there. I couldn't see you by then. I knew you were smiling. They always go quiet when they smile.": {
+   "mood": "Straight out with what she saw. Gentler after 'smiling'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "They ran past the hall candle so fast it bent over to watch. I counted the heels. I like a night when I get to count heels.": {
+   "mood": "Like a night at the fair, love. Relish them heels.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Quiet, last night. You stood in the long hall for a while doing nothing. I liked that bit. You've a good face for nothing.": {
+   "mood": "No gossip today. Just him, looked at through a little flame.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "There's a hand. I had it down as further off.": {
+   "mood": "Patting about, finding it. Glad it's nearer than she'd reckoned.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Careful, love, I drip.": {
+   "mood": "House rule number one. The hand stays put, mind.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Leave it there. I can tell where the rest of you is from that.": {
+   "mood": "Working out the rest of him from one hand. Content.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Got you. I don't need a light for this.": {
+   "mood": "Sure as a banister in the dark, love. No teasing.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I see who you sit with, love. I see all of it. I'd say if I minded. I'd say it loudly.": {
+   "mood": "Comfortable, all-seeing. 'Loudly' is a promise, nicely wrapped.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I let myself in. Your doorman bowed. I took it as a yes.": {
+   "mood": "Shawl off, feet up already. Not one bit sorry.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "No smell. What's the point of that.": {
+   "mood": "Sniffs it. Trade disgust. Not even worth a question mark.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "There's lamps coming along the coast road. Not mine. Bright, righteous little things. Six of them.": {
+   "mood": "Chatty, then watching. Sour on 'righteous'. A beat before 'Six'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Six righteous little lamps, and you took them one at a time. I haven't enjoyed an evening like it since Mother's funeral.": {
+   "mood": "Full and happy, as after a good dinner. Mother gets it last.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Morning, love. I only looked in the once. You'd your mouth open. It's a very honest face.": {
+   "mood": "Morning voice, kettle on. 'Honest' is meant, every bit.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "It can hear you. It's pleased.": {
+   "mood": "Passing on a message from the house, as you'd pass butter.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Come over by the flame, love. It's nothing bad.": {
+   "mood": "Like calling in a cat. It really is nothing bad.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I didn't think. I'd only ever had you from a candlestand's height. You've a whole top half.": {
+   "mood": "Tickled. Looking him up and down, first time, and enjoying it.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "I watch everybody. I only talk about you.": {
+   "mood": "First half's breezy. Second half's plain, and nearer.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I know. I can hear you not leaving.": {
+   "mood": "All candles out. She listens while she's talking. No hurry.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Then I'll see you home.": {
+   "mood": "A small promise, simply made, the way you'd leave a light.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Orange, love. Everybody's are.": {
+   "mood": "Breaks it to him kindly. It's only news to him.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Enough to make the candles for it.": {
+   "mood": "Eyes on the wick. That's the whole of it, said.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Good. That's what I wanted to hear.": {
+   "mood": "Settled now. Her hands haven't moved, and nor has she.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "...You. It was going to be somebody. Mother said don't ask.": {
+   "mood": "Found out, and glad. Long quiet before 'You', love.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "It's all right, love, I'm awake. I can see you in the bedside one. Go on up, you're swaying.": {
+   "mood": "Up with the lamps. Voice kept down, for them that's asleep.",
+   "pace": "unhurried",
+   "volume": "low"
+  },
+  "I left you a candle.": {
+   "mood": "Neighborly. Knows quite well what became of it.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You put it out.": {
+   "mood": "Not cross. Just so it's been said, love.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You're standing in the fire, love.": {
+   "mood": "As you'd tell a friend she's jam on her sleeve.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Now you're just a noise.": {
+   "mood": "Head on one side, hunting about for her. Honest.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You trimmed my wicks.": {
+   "mood": "Mild, for an accusation. One finger on the evidence.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I had them how I like to look out of them.": {
+   "mood": "As if somebody'd tidied her spectacles. Patient about it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Hall candle's leaning. He's in.": {
+   "mood": "Half an ear on a flame three rooms off. Certain.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I can't tell from here. Hopeful, are we?": {
+   "mood": "Has a squint, no luck. Then ribs her, ever so gently.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Stand by the fire, love. I can't see you.": {
+   "mood": "Budging up for somebody she can't find.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Then I'll see steam. It's something.": {
+   "mood": "Easily pleased, love, and quite right too.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Somebody's been at my honey.": {
+   "mood": "To the room at large. She's already counted the spoons.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It was you. You left a glass in it.": {
+   "mood": "Springs it. Enjoys it. Has forgiven her by 'glass'.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "What color's my shawl?": {
+   "mood": "Light, as if it had only just crossed her mind.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "And what color's honey?": {
+   "mood": "This is the one she wanted to ask. A shade nearer.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Oh, that's nice. I'll keep it, then.": {
+   "mood": "Warm right through. Stroking the wool. She's got it now.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "He'd only bow.": {
+   "mood": "Saving a lady some bother.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "And having bowed?": {
+   "mood": "Politely puzzled. Really wants the rule. One brow up on 'having'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You'd bow. I've seen it go on for an hour.": {
+   "mood": "Knows them both too well. 'An hour' is not exaggerating.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Five traps I built for this place and not one of them paid for. Nine septims and a goat. They gave the goat a statue.": {
+   "mood": "Lay out the account. One blow an item. The statue smarts.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "Who's been winding the blade backwards. No. Don't tell me. Sixty-one years. I know who.": {
+   "mood": "Accuse the room. Stop dead at 'No'. She knows. Let it drop.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "He oiled everything. Everything. You don't oil a dart.": {
+   "mood": "Real pain. Second 'Everything' lands heavier. Shake the head.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Four blows. That's what I get before my hand goes through the haft. I've counted. I've had time.": {
+   "mood": "Count it out. No pity wanted. 'Time' is the heavy one.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I had the gate half hung when they told me he'd died. I finished it anyway. I'm not an animal.": {
+   "mood": "Chin out. Job done, paid or not. Breath before 'I'm not'.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Don't tap it. Hit it. If you tap it, it knows.": {
+   "mood": "Teaching the iron and you together. Three blows. Mean it.",
+   "pace": "brisk",
+   "volume": "raised"
+  },
+  "Toast that loaf before you eat it. I can still smell. It's the only part of supper I get.": {
+   "mood": "An order, then the reason. The reason comes out smaller.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Good cold up here. Iron loves it. You take it out white, you walk it to the door, and the whole north does your quenching for you.": {
+   "mood": "Arms wide in the doorway. Proud, like she'd ordered it in.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "She mends people and I mend things. We each think the other has the easy job.": {
+   "mood": "Fair's fair. Square it off, both sides level.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "The one with the mop. Finally, somebody who hears a forge and stands up straight.": {
+   "mood": "Relief. Slap the bench. Somebody here's got a spine.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "The candle woman can only see me by the fire. So I wave.": {
+   "mood": "Short and decent. The wave's already happening.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "Best quench I've had since I died. She puts a hand in the trough and it stays cold all day.": {
+   "mood": "Full praise, full weight. It's a trough she's praising.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "His lordship. I built that man five traps in nine days and he died before I'd wiped my hands. I took it personally for a while.": {
+   "mood": "Offended at him for dying. Mellows by the last sentence.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Your sweeper's walked under every trap I ever built. I used to listen for it. Now I just wave.": {
+   "mood": "Used to hold her breath for him. Gave it up. Shrug.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Did you HEAR it? That's what a trued part sounds like. I sat up and clapped. Didn't make any noise, but I sat up.": {
+   "mood": "Overjoyed. 'HEAR' goes off like the trap did. Settle after.",
+   "pace": "quick",
+   "volume": "loud"
+  },
+  "I've had a look at your edge. Four blows' worth. It'll keep till tomorrow.": {
+   "mood": "Hands it back handle first. Job's done. No speech.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "Straight through. Go on, laugh. I always do.": {
+   "mood": "Gets the laugh in first, so he needn't worry.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Cold? Sorry. That's only me meaning well.": {
+   "mood": "'Sorry' drops like a tool. Pick it up, make light.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Try it by the fire. NOW. That was nearly a hand.": {
+   "mood": "Cheerful setting up. Hold at 'There'. The rest comes out small.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Don't grip. You'll only get air. Just leave it there and I'll come up to meet it.": {
+   "mood": "Big hands on careful work. Let it rise in its own time.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You've a lot of irons in the fire. Good. I never trusted a man with one. I'll take the hammer hours.": {
+   "mood": "Wave it off, and mean it. 'Hammer hours' is an offer.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "WHO'S LET THE FLUE GET LIKE THIS.": {
+   "mood": "Full bellow, straight up the flue. The soot should hear.",
+   "pace": "brisk",
+   "volume": "loud"
+  },
+  "...He kept the goat.": {
+   "mood": "All the wind out of her. Long stop first. Then barely.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "The gate came down last night like the end of an argument. Lovely. LOVELY.": {
+   "mood": "Good work, tasted slowly. Second 'LOVELY' off the leash.",
+   "pace": "even",
+   "volume": "loud"
+  },
+  "They sent bailiffs. For MY nine septims. I'd have fed them, if I could hold a ladle.": {
+   "mood": "Can't get over it. 'MY' big. Wobble on 'looked after'.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "You're warm. You left it on the air all night. I sat in it. I hope that's all right.": {
+   "mood": "Shy as a new prentice. Big voice, both hands round it.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "FOUR THOUSAND YEARS and somebody's finally carved.": {
+   "mood": "On her feet, telling the whole valley. Back indoors at 'carved'.",
+   "pace": "even",
+   "volume": "loud"
+  },
+  "Come here. Stand by the fire. I'm better by the fire.": {
+   "mood": "Waves him in, bluff. Second 'by the fire' is just for him.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Like that. Again. I could listen to it all night.": {
+   "mood": "Listening to the ring die off. Don't talk over it.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "That's him. That's exactly him. Oh, he'll hate it.": {
+   "mood": "Glee, one notch up each sentence. Keep it in the room.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "We'll get to twenty.": {
+   "mood": "Says it back to see if it'll bear weight. It does.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I've only just got the flue drawing.": {
+   "mood": "That's a yes, in smith's words. Gruff round the edges.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "I'm a dead one. You're the one who has to be hard.": {
+   "mood": "Owns up to it like a trade. Then hands over the work.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "No. That was never the point.": {
+   "mood": "Fond of an old fool. Turn the iron. No rush.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Like being paid.": {
+   "mood": "Three words, four thousand years on them. Set down gently.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I don't. That's the first time I've been able to say so.": {
+   "mood": "Surprised by her own voice. Full stop after 'don't'. Wonder.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "...Mm? Is it the gate? Did I hang the gate? Good. Good. Bank the fire, there's a love.": {
+   "mood": "Fast asleep, still on the job. Mumble it into the bellows.",
+   "pace": "slow",
+   "volume": "low"
+  },
+  "You stand like a soldier.": {
+   "mood": "Sizing her up across the anvil. Meant as praise.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "You're holding a duster.": {
+   "mood": "Only just spotted it. Honest concern.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Can you see me now?": {
+   "mood": "Hollers it, like from the far side of a field.",
+   "pace": "brisk",
+   "volume": "raised"
+  },
+  "And now?": {
+   "mood": "One step left. Same holler. Still hopeful.",
+   "pace": "brisk",
+   "volume": "raised"
+  },
+  "It doesn't listen otherwise.": {
+   "mood": "Last word on hammers. No argument taken.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "No you don't.": {
+   "mood": "Straight back, flat of the hand. Not offended.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "...Could be any of us.": {
+   "mood": "Long think. Then small voice, owning up for everybody.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "PASS THE SALT.": {
+   "mood": "Down the whole table. Nobody's deaf. She's just sure.",
+   "pace": "brisk",
+   "volume": "loud"
+  },
+  "I like to have it NEAR.": {
+   "mood": "Dignity, at a bellow. Down hard on 'NEAR'.",
+   "pace": "even",
+   "volume": "loud"
+  },
+  "Not me. I tried. It went through.": {
+   "mood": "Clearing her name. 'Through' still rankles.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "...I tried HARD.": {
+   "mood": "Sulking. One thump on 'HARD', then done.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Nine septims.": {
+   "mood": "Out of nowhere, tasted like a first mouthful. To nobody.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Nothing. I just like to say it out loud before supper.": {
+   "mood": "Caught at it. Not ashamed. It's grace before meat, is all.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "That needle's got a lovely point. Who did it?": {
+   "mood": "Craftsman's eye. Honest praise, and no idea what's coming.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "Did I? ...Never got paid for that either.": {
+   "mood": "Tickled pink. Long beat. Then it goes on the bill.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Your doorman bowed to me for a full minute. I think he recognized the type.": {
+   "mood": "Flattered, darling, and in no doubt that one ought to be.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The man with the broom. I've tried, you know. Three times. I tripped, a door opened, and once he simply bent down for a coin. Remarkable.": {
+   "mood": "Three failures, told like three good dinners. Savor 'Remarkable'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Two hundred and forty-odd bottles on that sill, one a year, and not one of your predecessors thought to bring a glass.": {
+   "mood": "A reproach in silk. 'Glass' arrives last, and rather late.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I lay down because the Emperor had gone peculiar and the court was unbearable. I thought I'd sleep until it passed. Did it pass?": {
+   "mood": "Idle until the question. That, she would truly like answered.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "It's a consomme. One keeps the stock going. Nobody has ever asked me of what, and I do think that's good breeding.": {
+   "mood": "The perfect hostess. One simply doesn't hear what wasn't said.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I had a hundred and eleven letters under the door. I've opened four. Everyone is terribly worried about something in 3E 390.": {
+   "mood": "Fanning herself with somebody's urgent news. No urgency in it.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Such a bracing climate. I've put on a second pair of gloves and been told it isn't enough. I'm two hundred and something, darling. I am the draft.": {
+   "mood": "Shivers from good manners only. A pause before 'I am the draft'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I don't dine on the household and I don't dine on guests. Trespassers are another matter. One must draw the line somewhere, and I draw it at the front door.": {
+   "mood": "House rules, charmingly. 'Front door' closes without a sound.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The help is from Oblivion. One could tell from the corners.": {
+   "mood": "Lofty. Then rather too impressed by those corners.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The chandler leaves a candle on my step every evening. It's like being courted by a lighthouse.": {
+   "mood": "Complains of it. She'd be desolate if it stopped.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I walked through your smith once. It was like a warm draft with opinions.": {
+   "mood": "Recalling a curious vintage. Let 'opinions' linger on the palate.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "She tells me the news. All of it. Without stopping. It is like owning a river.": {
+   "mood": "Worn out by it, beautifully. Drift off downstream at 'river'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Dear Haldrek. He opens a door as if it were an occasion. My last butler was alive and had nothing like the presence.": {
+   "mood": "Real affection, loosely worn. One dry glance for the butler.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The gentleman next door has asked me to stop mentioning my age. I'd stop, but it's the only thing we have in common.": {
+   "mood": "Wounded, for a sentence. Then gossiping about herself.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The man with the broom. I've stopped trying. I simply watch. I have paid for a box and seen less.": {
+   "mood": "Retired from the chase, opera glass raised. Entirely content.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The one at the back. They never count the one at the back. He'll wake in the snow with a headache and a new respect for cellars.": {
+   "mood": "Over the rim of the glass. A connoisseur never boasts.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "A little bat told me. It'll be a quiet lot tomorrow. The ordinary sort, in the ordinary hats.": {
+   "mood": "Behind the fan. Mildly sorry it isn't more amusing.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "A little bat told me. Three tomorrow, and the one in front has a drawing of your house. He's holding it the right way up.": {
+   "mood": "Behind the fan, warming to it. 'Right way up' is praise.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The bats are back. One person tomorrow, on foot, with something in a parcel. I shouldn't pull anything too hard.": {
+   "mood": "The fan comes down an inch. Go gently with this one.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "A little bat told me. Six tomorrow, and the one in front collects. He'll mend the first trap he meets and he can't walk past gold.": {
+   "mood": "A man's two weaknesses, offered round like bonbons.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "My bat again. Six tomorrow, along the coast road, with a piece of paper. They've come to the right house about the wrong man.": {
+   "mood": "Delicious, every crumb. Take 'the wrong man' at leisure.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "How warm you are. I'd quite forgotten that people do that.": {
+   "mood": "Something mislaid for centuries turns up. Taken aback, elegantly.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Mind the cuff. It's older than your country.": {
+   "mood": "Pure reflex. One notices she hasn't moved the cuff.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Darling. In my day one was introduced to a hand.": {
+   "mood": "One eyebrow, at leisure. The hand may stay, however.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Don't take it away. I shan't do anything with it. I'm only enjoying the pulse.": {
+   "mood": "Sincere, and a little startled to be. Nothing hungry in it.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "So many of us. In my day that was a quiet household.": {
+   "mood": "Yawns at the scandal. She has known larger ones before breakfast.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "They talk about you in Dawnstar. Lights that go out one at a time. I do admire a man with a method.": {
+   "mood": "Reading you your notices. Applause with two fingers.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "It says DO NOT. In fairness, it doesn't say what.": {
+   "mood": "Eyes still shut. Most reasonable, for a voice from a box.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "\"A vampire.\" An article, darling. Not even a name. One dresses for these things and that's what one gets.": {
+   "mood": "Truly pained. 'Article' held out at arm's length, darling.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You left something on my sill. How very thoughtful. I've started the stock.": {
+   "mood": "Gracious, as if for flowers. The stock, only in passing.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Mornings by default, I believe we said. I've drawn the curtain. You may have the other glass.": {
+   "mood": "Through a drawn curtain, hours before her time. Generous.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Bless them.": {
+   "mood": "The usual joke, left out for once. Two words, meant.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Walk with me, darling. It isn't far. Nothing is, down here.": {
+   "mood": "Takes an arm she wasn't offered. No haste whatever.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "...All of them? The whole line? And the Dragonfires?": {
+   "mood": "No lounging now. Each question smaller. She had friends there.",
+   "pace": "very slow",
+   "volume": "quiet"
+  },
+  "Come in by the front door at night with a torch, and find out.": {
+   "mood": "Pleasant as an invitation, which is what's wrong with it.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "It got older. Then somebody lit a fire in the hall.": {
+   "mood": "Two centuries in three words. A rest. Then the fire.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Then knock, some time.": {
+   "mood": "A card left on a tray. She'll be in.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You were a little worried. It suits you.": {
+   "mood": "Straightens your collar with it. Kindly amused, darling.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Nobody knocked. It was in the lease. I've always been too good at paperwork.": {
+   "mood": "First sentence quite bare. She drapes the rest over it.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Don't haggle, darling. You'll get the mornings by default.": {
+   "mood": "Pen still wet. More pleased than she had planned to be.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Darling. It's the middle of the day. Whatever it is, is it on fire?": {
+   "mood": "From under a pillow. Courteous to the last. Eyes shut.",
+   "pace": "slow",
+   "volume": "low"
+  },
+  "I noticed. I returned it.": {
+   "mood": "Two very small doors, closed very pleasantly.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "That is how one returns a candle.": {
+   "mood": "Etiquette, for the provinces. Not a crumb of guilt.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I was circulating.": {
+   "mood": "As if there had been a ball, darling.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I do apologize for walking through you.": {
+   "mood": "Exquisite manners, barely attached to any regret.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "No. But I do it nicely.": {
+   "mood": "Gives in at once. Rearranges one sleeve.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "About whom?": {
+   "mood": "Perfectly idle. She has guessed, of course.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Is that a new apron?": {
+   "mood": "Making conversation. Quite unarmed, for her.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I do believe that was a joke.": {
+   "mood": "Sits up by an inch. A rare bird, sighted.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I wouldn't know, darling. I'm on a very restricted diet.": {
+   "mood": "Innocence, worn badly and on purpose. 'Restricted' takes its time.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "It's a scent. It cost a villa.": {
+   "mood": "Chin up by one degree. The price is exact.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I beg your pardon?": {
+   "mood": "She was miles away, in better company. Honestly lost.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "This gown was sewn for a coronation.": {
+   "mood": "One hand along the velvet. One ought to kneel, slightly.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Does one tip the doorman?": {
+   "mood": "Honestly asking. It's two centuries since she carried money.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "And then?": {
+   "mood": "Only curious. Wants the next part, and will wait for it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "All water is one water. The well, the White River, the harbor at Solitude, the cup in your hand. I'm in all of it a little. Don't think about the cup.": {
+   "mood": "It is all true. She says it evenly. Kindest about the cup.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The ones in the niches are so still. I asked the doorman how he stands it. He bowed. I waited for the rest. I am still waiting, and so is he.": {
+   "mood": "Still wondering. The bow was a good answer. She means that.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I can only go where the rain can. I tried a cave once. It was like being a letter nobody sends.": {
+   "mood": "It was lonely. She does not know that is the word.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Ink runs. Chalk runs. Nobody has ever written me down. I used to think that was freedom.": {
+   "mood": "She used to think so. She thinks again now. 'Freedom' is slower.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I was in a man's lungs once. Briefly. He was very good about it.": {
+   "mood": "Placid. It happened. What she remembers is his manners.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I don't keep people. I used to keep people. It was a different time, and they were very heavy.": {
+   "mood": "Calm, a long way down. 'Heavy' is only their weight.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Something here was dropped by a king and something by a boy. They sound the same if you tap them. I keep them next to each other.": {
+   "mood": "One in each hand. Tap. Tap. There is no difference.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The sea below you is freezing over. You can hear it think. It takes weeks to decide anything, and then it means it.": {
+   "mood": "Listening while she speaks. She leaves the sea a gap to answer.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The paper on my wall? It was a lease, I think. It ran.": {
+   "mood": "Trying to help. 'It ran' is all there is.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She sews so that nothing comes apart. I have never made a thing that stayed together. I watch her for hours.": {
+   "mood": "Hours of watching. Admiration, and no envy, because why would there be.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She dries the floor behind me. I've started walking in patterns. She hasn't said anything. She has started mopping in patterns.": {
+   "mood": "She noticed one thing, then the next. Quietly delighted by 'patterns'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She can't see me unless I hold a candle, and I can't hold a candle. We shout.": {
+   "mood": "Two facts that don't fit. Then what they did about it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I can put my hand through her and she can put hers through me. We did it for most of an afternoon.": {
+   "mood": "A good afternoon. Nobody has told her it was odd.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She asked whether running water troubles her kind. I said I had never found that it did. She went quite quiet.": {
+   "mood": "She reports the quiet too. She isn't sure what it was.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The doorman's feet are wet every wet night. He's never said. I put a warm current past the door for him once.": {
+   "mood": "She did a kindness. It comes last because it happened last.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The cold man says I am damp. I said yes. He said it again. I think he wanted me to be sorry, and I didn't know which part.": {
+   "mood": "Working it out again. She would be sorry, if shown where.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The rain misses the man with the broom. I asked it why. It hadn't noticed.": {
+   "mood": "She asked the rain. She believed it. A small frown stays.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "They all said the same word when the fire went out. I've been saying it since. I don't think it's a nice one.": {
+   "mood": "A found word, turned over like a shell. Carefully. Not repeated.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I found this. It was in a clam. The clam had finished with it.": {
+   "mood": "Holds it out flat. The clam was asked.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The candle woman wanted these. I don't know why. They don't sound of anything.": {
+   "mood": "She held one to her ear. Nothing. Hands them over anyway.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You're warm all the way through. How do you keep it in?": {
+   "mood": "A real question. She would like to know how it's done.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Your hand is wet now. That's me. Sorry. No, I'm not.": {
+   "mood": "Says sorry as she was taught. Looks. Finds she isn't.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "You can lean. I don't pull. Not any more.": {
+   "mood": "Steady as a bank. A rest before 'Not any more'.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I'm holding it very loosely. Can you tell? I've been practicing on the bucket.": {
+   "mood": "All of her attention is in one hand. Proud about the bucket.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You sit with all of us. Good. I was told people only had the one. It seemed a small way to hold water.": {
+   "mood": "She approves. One person would be a very small cup.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You're the one who opened the lid. Hello. You're very dry. Is that on purpose?": {
+   "mood": "Head just above the water. Interested. Not shy, not rude either.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "\"A thing in the well.\" That's nearly right. Most people don't get as far as the well.": {
+   "mood": "Pleased with whoever wrote it. They came so close.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The stones here are wet. Somebody saw you off.": {
+   "mood": "Says 'Somebody'. Knows who. Leaves it there.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You breathe all night. In and out. Nobody asks you to. I listened to all of it.": {
+   "mood": "She listened till morning. It was the best thing on.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "The plate at the door was the cold man's. He ate the parsley.": {
+   "mood": "A fact, held up like a glass. She looks round, satisfied.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Come to the water. I want to show you something and I want you to say yes first.": {
+   "mood": "Asks before. She learned that. Then she waits for the yes.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Oh. You did.": {
+   "mood": "'Oh' came by itself. The rest is wonder, kept level.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Off what? ...Off you? All of it? That's the most extravagant thing I have ever heard.": {
+   "mood": "Three questions, each one wider. Then it reaches her: ceilings.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "I let go. I'm quite proud. Don't tell the witch. She'll make it a candle.": {
+   "mood": "Lets that settle. Then the pride. Then a small practical worry.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Over the well. So that it's the first thing I see when I come up.": {
+   "mood": "She has thought where. 'When I come up' is the gift.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Water that learned to look back. Drink anyway.": {
+   "mood": "The truth, and a steady cup. She doesn't look away.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "...Yes. I thought it might be something like that.": {
+   "mood": "She guessed it four hundred years ago. Now somebody has said it.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I won't. I only needed to do it once, with somebody watching.": {
+   "mood": "At once, and gravely. Nobody was watching the other times.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "It says the one thing none of their papers say.": {
+   "mood": "Looking at the gold thread, not at him. Content.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I was asleep. I think. I was a harbor, and then there was your voice.": {
+   "mood": "Coming up from deep water, one sentence at a time.",
+   "pace": "very slow",
+   "volume": "low"
+  },
+  "Yes.": {
+   "mood": "She agrees. It was true when it was said.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "No. I answered it anyway. I thought you'd like to know that I knew.": {
+   "mood": "Being helpful right to the end. There is no cheek in it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "If I stand by the fire I shall be steam.": {
+   "mood": "Mild, as one gives one's address.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You can't eat.": {
+   "mood": "True, so she says it. Not unkind.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I have some in my hair.": {
+   "mood": "An offer. She means the salt. Already reaching up.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "What is the needle for?": {
+   "mood": "Wants the whole answer, from the point to the eye.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You smell of old rain.": {
+   "mood": "Where she comes from this is a nice thing to say.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It was a Tirdas. I remember it.": {
+   "mood": "Certain. She was there. She was the rain.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I wanted to know if it floats.": {
+   "mood": "Owns up, without noticing that it is owning up.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "For a little while. Then it was a different map.": {
+   "mood": "The result of an experiment. A rest between the two halves.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The smith was in the trough again.": {
+   "mood": "The day's news, in the order it got wet.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The floor is thinking about it.": {
+   "mood": "Looks first. Then answers on the floor's behalf.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Stendarr's mercy on this place. We're told it harbors a Daedra, a witch, a ghost, a vampire, a thing in the well, and one, I am reading this, \"other\".": {
+   "mood": "Reading the charges. Level down the list. Stops, baffled, before 'other'.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Light as you go. Nothing unclean likes to be looked at.": {
+   "mood": "Standing order, over the shoulder, to five tired people. It carries.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Every lamp burning. Every one of them at peace. Somebody keeps this place better than we keep our own hall.": {
+   "mood": "Not on the list. Slow. Counting everything that isn't wrong here.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Out. All of you. There's nothing here but a doorman. Wipe your feet.": {
+   "mood": "Case closed. Carries to the back. 'Wipe your feet' is meant.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "A ghost is somebody who used to be here. I'm somebody who was never supposed to stay. The one's a sorrow. The other's a draft.": {
+   "mood": "Settles a common mistake, kindly. A rest before 'The other's'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The masons began in a winter that wouldn't end, and built straight through it. When they'd hung the great door and shut it, some of me was still indoors. Nobody looks behind a door.": {
+   "mood": "An old family story. The last sentence light, eyes on a door.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "My great-aunt was a lovely clear winter. She took Dawnstar harbor and wouldn't give it back until Rain's Hand. The ships stood perfectly still in it, like spoons. We don't mention her at table.": {
+   "mood": "A difficult relative, spoken of warmly and not for long.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I've put out a good many candles in this house. By sighing. I don't mean to. I see a whole row of them, all being so brave.": {
+   "mood": "A small confession. Real sympathy for the candles.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The steward counts the forks every evening. He's two short. I know where they are. I'm waiting to be asked.": {
+   "mood": "He might walk in any moment. Patient. Not a shadow in it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You leave your breath lying about when you talk. Little clouds, all over the hall. For a good many winters I thought people were only being generous.": {
+   "mood": "A habit people have, long misunderstood, much admired. Unembarrassed.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "They set a chair for me, up by the throne. They never say who it's for. They call it the drafty one, and they dust it first.": {
+   "mood": "Flattered by a slight. Leaves him to be the one who notices.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The dress is the bride's. She left it on the stairs and ran, very sensibly, in somebody's cloak. I'm only keeping the shape in it until she's back.": {
+   "mood": "Minding somebody's property. No doubt whatever at 'until she's back'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "There's a great deal of me outdoors, all the way to Atmora, and nobody's ever been introduced to any of it. It takes a roof to be somebody.": {
+   "mood": "Geography first. Then 'indoors', as others say it in a temple.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "A guest should be warm, dry and fed. The steward has it written down on a card. I've only ever managed dry.": {
+   "mood": "Recites the card. Owns to her share of it, modestly.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I breathed that fern onto the window. I've never seen a fern. Somebody traced it once with one finger, all the way round, so I kept it up for eleven winters.": {
+   "mood": "A modest artist. The eleven winters are loyalty, said lightly.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I've put a cushion on your chair. I wasn't sure which way it goes, so there's one underneath as well.": {
+   "mood": "Hospitality, thoroughly researched. Faint pride. No idea it's comical.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "At New Life they bang the pots to drive the winter out. I go as far as the porch, so as not to spoil it for them, and then I come back in with the cook.": {
+   "mood": "A good sport. Nobody is to feel awkward on her account.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It snowed so hard on the night of the wedding. I like to think the rest of me had only leaned in to hear the music.": {
+   "mood": "Comes near the truth, courteously, and steps round it.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The seamstress offered to turn this hem. I said it isn't mine to turn, the bride will be back for it. So she only pressed it, very carefully, to be ready.": {
+   "mood": "A scruple, understood by both sides. Grateful for the pressing.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She comes from a place where it has never once snowed. I showed her some. She stood at attention until it was over.": {
+   "mood": "A present, received under arms. Pleased with how it went.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She can't see me at all. Where I stand, her flames go thin and look straight ahead. She says I'm the best-mannered gap she's ever met.": {
+   "mood": "Repeats the compliment word for word. She has kept it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The smith and I shook hands. Hers went through mine and came back with snow on it. She laughed until the balcony lost an icicle. I was fond of that one.": {
+   "mood": "A social success. A moment's mourning for the icicle.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Lady Quintilla keeps no fire down there, and no candle, and never once asks if I'd like to sit. I can't think when I've been made so welcome indoors.": {
+   "mood": "Truly grateful. Has not considered any other reading.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I held her still in the fall for three hundred winters, in the middle of a word. I've apologized. She finished the word for me. It was 'oh'.": {
+   "mood": "A grave apology, retold. Let the 'oh' be very small.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The doorman bows to snow. People have hurried past me for as long as there have been doors. The first time he did it, I went back and came past again, to be sure.": {
+   "mood": "A wonder, told lightly, as if it were nothing much. It was.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "His lordship has a complaint about me that's a thousand winters older than I am. I asked him how he'd managed it. He said he'd seen me coming.": {
+   "mood": "Interested in the arithmetic. Not offended in the least.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "An icicle as long as a sword let go above the man with the broom. He'd stopped a step short, to sneeze. That one took me all winter. He didn't even look up.": {
+   "mood": "Discipline within the family. The last sentence with regret.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "She stood with her back to the ice for three hundred winters. It's the most courteous thing anybody has done for me. I wasn't nearly dressed.": {
+   "mood": "The highest praise she has. Warm. Then modesty, a shade quicker.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The castellan put it in writing himself, that she's to hold the lady's door. I was so touched. He's never once said good morning.": {
+   "mood": "Touched, and quite mistaken. The voice must not know that.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The two sewn ones stand still when they're looked at. So do I. We met on the stairs on Fredas, and I'm told that supper was very late.": {
+   "mood": "Two parties, equally polite, equally still. Sorry about the supper.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Cinder waves to me every morning from the far end of the hall, and I wave back. We've never discussed the distance. I don't know of a kinder one indoors.": {
+   "mood": "Fondness the length of a hall. The distance is the kindness.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Aslaug leaves soup by my chair. I wouldn't hurt her for the world, so I hold it until it's stopped steaming, and then I tell her it was beautifully clear.": {
+   "mood": "A considerate fib, told in confidence. 'Clear' is high praise.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Shut the door.": {
+   "mood": "Three hundred winters of waiting to say it. Perfectly civil.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "...Somebody's there. ...Somebody's indoors.": {
+   "mood": "A rest after each. The second is the better news.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "You're breathing. ...I can see it. ...Do go on.": {
+   "mood": "Observed through ice, with interest. Then leave is graciously given.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "Come closer. ...No. ...That's near enough. ...This side's mine.": {
+   "mood": "Changes her mind, courteously. Keep every rest. 'This side's mine' without rancor.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "The music's only stopped. ...It'll go on. ...I've kept my place.": {
+   "mood": "Reassuring a guest who hasn't asked. Long rests. No doubt at all.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "I've one hand free. ...Is this waving?": {
+   "mood": "One statement. A rest. Then a real question, hopefully put.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "Are you... comfortable? ...There's a chair. ...It's under the roof.": {
+   "mood": "Reaches for an old word and finds it. Keep the rests.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "You came back. ...Nobody's come back before. ...And I've nothing in.": {
+   "mood": "Surprise, held level. Then a hostess with an empty larder.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "I'd get up. ...I'm holding the waterfall.": {
+   "mood": "An apology for not rising. The reason follows, after a rest.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "Are you going? ...Shut the door. ...No. Leave it. ...I'd like to hear you come in.": {
+   "mood": "Begins an old order. Stops. Takes it back, and comes nearer.",
+   "pace": "slow",
+   "volume": "quiet",
+   "where": "behind ice"
+  },
+  "They all looked up. Everyone does, indoors. One of them put out his tongue to catch some, and then he saw that the others had seen.": {
+   "mood": "A hostess watching her own party. Tender about the tongue.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Frost salts. I understand that people pay for them. I'd always thought of them as crumbs.": {
+   "mood": "Mystified by the price. Hands over crumbs with full ceremony.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Snowberries. They came up through the step this morning and waited there to be noticed. I've stood on that step. So I've brought them to you.": {
+   "mood": "'I know how that is' is said in passing. It isn't.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "This is a flower. It has no business to be out yet. I told it so, and it stayed where it was. I thought the two of you should meet.": {
+   "mood": "A formal introduction between two parties she approves of.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "One of the steward's forks. It turned up in a drift. Do keep it. If they were ever all there, he'd have nothing to do in the evenings.": {
+   "mood": "A theft, reasoned out kindly, entirely for the steward's good.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Oh. People don't, as a rule. They put out a hand, and then they remember something they'd left in another room.": {
+   "mood": "Startled. Then how it usually goes, without complaint.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You may, you know. The snow doesn't come off on people any more. ...Hardly any of it.": {
+   "mood": "Reassures him. A rest. Then strict honesty.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I've been a draft on the stairs and a skin on the water jug. I'd never been anybody's elbow. Do go on.": {
+   "mood": "Weighs up being an elbow. Finds she is for it.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Oh. Nobody's dripping. I'd been so worried about that.": {
+   "mood": "A long worry, put down at last. Now for the hand.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You go round the whole house of an evening and sit with each of them in turn. So does winter. I'd think it rude to leave somebody out.": {
+   "mood": "Compares him to a season. From her that is praise.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You did shut it. ...Thank you. ...Do forgive me. I've been meaning to get up.": {
+   "mood": "Out of the ice. Keep the rests. Then manners, coming back.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The Vigil brought a list of everyone here who isn't supposed to be, and I wasn't on it. I've not been supposed to be indoors since there were doors. I don't wish to make a fuss.": {
+   "mood": "A snub, very well borne. Not quite well enough.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I forgot myself last night, and it snowed in the hall, a good hand deep. You slept through it. I've put it all back. If there's some in your left boot, that was on purpose.": {
+   "mood": "Apologizes to the whole house. Not for the boot.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You've seen the date. Yes. It was to be that evening. Everyone could ask one guest. I'd written mine out so nicely, and then I couldn't think of anybody I knew.": {
+   "mood": "An old hurt in company manners. Slower toward 'anybody I knew'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You were warm all night, by yourself, without once being told to. I put another blanket on you every time I was impressed. There are fourteen.": {
+   "mood": "Astonished at him. The blankets are reported in perfect earnest.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "To whoever sets one chair too many.": {
+   "mood": "Glass up. Thanks for a mistake she hopes was on purpose.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Would you come with me? Mind the step. It's gone rather clear.": {
+   "mood": "Shows the way as down a great staircase. Mindful of his feet.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Winters. ...You stayed for six. ...I'd only hoped for one.": {
+   "mood": "Still counting. Each rest is one. Nothing mournful.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Can't you? ...Oh, good. ...Is that good?": {
+   "mood": "Good news, surely. Then a real doubt. Keep the rests.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I think so. It goes back to where it began, and there's somebody there.": {
+   "mood": "Hears the end for the first time. A rest before 'somebody there'.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "It's danced in pairs. I'd count them, every winter, in case.": {
+   "mood": "Lightly. It's the loneliest thing she says, so don't lean.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Until one of us lets go. I'm not going to, so I'm afraid it rests with you.": {
+   "mood": "The rules, gravely explained. She has already chosen.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Is that what they're for? I thought you all just held them and sighed.": {
+   "mood": "New to her. Honest interest, both hands quite still round it.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You're the first to ask. The others banged pots. ...Yes. I'd love to. Do I just stand here?": {
+   "mood": "A long rest before 'Yes'. Then at a loss, and happy.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "That was me, I'm afraid. ...It's all in now.": {
+   "mood": "An apology with nothing sorry in it. Home by the end.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You haven't woken me. I was only being the window. It's a clear night, and it doesn't need anybody but me. Do go back to where the blankets are.": {
+   "mood": "A window's voice at night. Sends him back to bed, gently.",
+   "pace": "slow",
+   "volume": "low"
+  },
+  "...Something's lit. ...I felt my hand close.": {
+   "mood": "Two findings, a long rest between. The second one astonishes her.",
+   "pace": "slow",
+   "volume": "even",
+   "where": "behind ice"
+  },
+  "There's a roof on. I heard it from in there, like the lid going on a box, so I thought I'd better stand up. Don't look at my knees. They're new.": {
+   "mood": "Longer sentences, tried like new stairs. Dignified about the knees.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I came up to the hall on foot today, by the door. It's very grand, by the door. I'd only ever come in under it.": {
+   "mood": "Arriving properly, at last. Enjoys 'by the door' both times.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I've been through every room for the rest of me, and I'm all here. There's even a snowdrop. I haven't had the heart to tell it where it's growing.": {
+   "mood": "Whole again, and says so lightly. The snowdrop is a confidence.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "There's a fire in the linen room. I'd been keeping snow in there, on the shelves, folded. It's no matter. I've my shoulders back, and they do go with the dress.": {
+   "mood": "Gives up her folded snow without a murmur. Glad of the shoulders.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "They've lit your bedchamber. Some of me was lying on that bed, about so deep. It got up and came to find me. I hope you'll sleep as well as I did.": {
+   "mood": "Sees nothing odd in it whatever. A good night, properly wished.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The stillroom's alight. I could smell honey from the garden, and that's how I learned that I've a nose again. I'd wondered what was missing from the front.": {
+   "mood": "Follows the honey to its conclusion: a nose. Discreetly delighted.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The forge took at last. The whole wall rang, and a moment later I could feel my feet. They're further off than I remember.": {
+   "mood": "A rest before the feet. Civil regret at how far off.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "They've seen to the cellar. I'd mislaid a hand down there, behind the racks, and it came back by itself. It's only housekeeping. You tidy, and things turn up.": {
+   "mood": "Waves it away as housekeeping. It is nothing of the kind.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The well has its light again. I saw a face in the water and thought, there I am at last. It was hers. She was very nice about it.": {
+   "mood": "A mistake at a mirror, told graciously against herself.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The bath's steaming. I stood in the doorway to admire it, and lost about an inch, all round. It's a handsome room. I'll go on admiring it from the garden.": {
+   "mood": "Sincere praise for a room, from well outside it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "There's a whole row of blades in the armory, points down, in order. I used to do the eaves like that. People took another door.": {
+   "mood": "One craftsman on another. The last sentence, mildly puzzled.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Somebody's burning an onion in the kitchen, on purpose. I understand that's how indoors smells when you're expected. I've walked past it five times.": {
+   "mood": "Remarks on a smell. 'Five times' is what she means to say.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Somebody laughed in the servants' hall, and stopped when I came by. I've been going round the long way since, so that they needn't.": {
+   "mood": "Considerate. No grievance in it, and that is the hard part.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Something's been put straight again, down among the old ones. They were lying still before I'd so much as snowed. I used to go down there and listen to how it's done.": {
+   "mood": "Respect for her elders in stillness. Unhurried to the end.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You have robbers in most nights, and the house comes out of it better. We had one wedding in, and it took the roof. I'd love to know how you choose your guests.": {
+   "mood": "Honest envy, one host to another. The end is a request.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It's whole down there again, to the last stone. I went to the bottom step and said good evening, and nobody stirred. I'd call that manners.": {
+   "mood": "Moved by good manners. An expert's praise for lying still.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Just the one night? I generally stay until spring. ...Give me your hand, then. I've kept mine by the lamp all evening, so that it'd be fit to hold.": {
+   "mood": "Asked as of any guest. Then plainly glad of the hand.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You've had my cellar for two hundred and forty winters, and nobody's introduced us.": {
+   "mood": "A hostess mending an oversight, only a few reigns late.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "How dreadful. One would have left a card.": {
+   "mood": "Mortified, and quite sincerely. A lapse, darling, of two centuries.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I was in the waterfall.": {
+   "mood": "A sound excuse, simply offered.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "One does hear that of the better families.": {
+   "mood": "Recovers. A waterfall turns out to be perfectly respectable.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You were holding me. In the fall. The whole time.": {
+   "mood": "She fits it together out loud. There is no blame in it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Was I? I'm afraid I never know when I've got hold of somebody.": {
+   "mood": "Caught in a lapse of manners. Real concern, neatly folded.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "No. It's the only time I ever knew where I was.": {
+   "mood": "She is usually everywhere. This was somewhere. She says so plainly.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I do hope I was no trouble to you, all those winters in the ice.": {
+   "mood": "An overdue courtesy, properly paid. A shade formal, being shy.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "You hummed, my lady.": {
+   "mood": "Three hundred winters of evidence, in four words. Respectful.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Did I? I'm so sorry. What was it?": {
+   "mood": "Mortified for a moment. Then she truly wants to know.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "First half of something.": {
+   "mood": "All she has. Handed over exactly as found.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "There is snow on my floor.": {
+   "mood": "Report the incursion. Look at no one in particular.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "So there is. How careless of me. Does it count as dust?": {
+   "mood": "Sorry at once. Then a sincere point of law.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "...No. It is weather. It is outside my terms.": {
+   "mood": "Halt. Consult the contract. Yield the floor on a technicality.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Then I'll leave it, shall I? It's perfectly clean.": {
+   "mood": "Delighted with the ruling. Leaves it there like flowers.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "SHUT THAT DOOR.": {
+   "mood": "Bawl it through the wall. The coals come first.",
+   "pace": "brisk",
+   "volume": "loud"
+  },
+  "Thank you. I've been saying so for three hundred winters.": {
+   "mood": "An ally at last. Grateful, without a trace of irony.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It's you that's come in by it.": {
+   "mood": "Fair's fair, so point it out. Already gone soft on her.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "Yes. I'd like it shut behind me.": {
+   "mood": "Clears up a misunderstanding. Doesn't move an inch.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "They'd one block left over. And one winter. Masons hate waste.": {
+   "mood": "Origin, as told. 'Waste' weighs the same as the rest.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Winter got in a crack. Something had to give. Took a step.": {
+   "mood": "Incident, in three parts. A full rest before 'Took a step'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Cold gets in the left knee first. Snow by second watch. Knee's never wrong.": {
+   "mood": "Weather report. Source: one knee. Total confidence.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "East wall's a finger out. Been watching it. It hasn't corrected itself.": {
+   "mood": "Long watch on a wall. The last sentence is patience, not hope.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Crown's one merlon short. The roof did it. Roof came off worse.": {
+   "mood": "Damage noted, both sides. Dry at 'worse'. No smile.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Don't eat. Don't sleep. I've started blinking. It was pointed out.": {
+   "mood": "Three facts. The third is progress. She doesn't call it that.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Your boots stand watch on my feet. Keeps them warm. Yours. Mine wouldn't notice.": {
+   "mood": "A kindness, logged as storage. 'Yours' put down with care.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Door to hearth, forty-four paces. Nineteen when you're hungry.": {
+   "mood": "Measured. Checked. 'Nineteen' is fond, for those who know her.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Nothing's got past me yet, Relief. Nothing's tried. It counts.": {
+   "mood": "Clean record. A rest before 'It counts'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Plan is, hold until relieved. After that the plan's blank. I've checked twice.": {
+   "mood": "Steady as far as 'blank'. 'Twice' is the one loose stone.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Masons carved me at forty. Good age. Saw no reason to change it.": {
+   "mood": "Age on record. No complaints received. Dry.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Old Warden said goodnight to every statue. Answered him once. Still owe sixty.": {
+   "mood": "A debt, outstanding. 'Still owe sixty' put down with care.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "My lady opens doors. I shut them. We're very close.": {
+   "mood": "Two facts, one finding. 'Close' is meant. Not explained.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Seamstress offered to close my crack. Told her it's load-bearing.": {
+   "mood": "Offer declined, with reason. Respect on both sides.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Found one loose buckle on the Kynreeve. She hasn't slept since. She never did.": {
+   "mood": "One soldier on another. Dry. A rest before 'She never did'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Chandler posts a candle by my plinth. Says it's company. Didn't say whose.": {
+   "mood": "Unsolved. Noted. The question is left standing where it is.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Smith looks at me like an anvil. That's her highest rank.": {
+   "mood": "Promotion received. Entered without comment.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Tenant considered my throat. Then she considered her teeth.": {
+   "mood": "Threat assessed. Two looks. File closed.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Well woman says she'd wear me to sand. Nine hundred winters. No hurry.": {
+   "mood": "A long forecast, accepted. No hurry on either side.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Doorman bowed to me, first watch. I hadn't moved yet. He knew.": {
+   "mood": "One sentry on another. 'He knew' is the highest mark she gives.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "His lordship says I loom. Looked into it. I do.": {
+   "mood": "Complaint investigated. A rest. Complaint upheld.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Sweeper reported his knees to me, for weeks. Told him, noted. He's moved two statues down.": {
+   "mood": "A sick report, heard for weeks. 'Noted' at the same height.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Orders said the lady. One lady left. Didn't ask further.": {
+   "mood": "The reason for all of it. Flat. Nothing to defend.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "My lady hums. Nights, mostly. All those winters. Didn't report it.": {
+   "mood": "A sentry's one omission. Lower. 'Didn't report it' is the tender part.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Castellan meant his wife. I've thought it over. He was mistaken.": {
+   "mood": "Old order, reviewed. A long rest before 'He was mistaken'. Final.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Tuck dusted me to the knee. Then I said, left a bit. Haven't seen her since.": {
+   "mood": "Progress: one knee. She misses the duster. It stays off the log.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Cook puts a plate by me, every supper. I don't eat. So I guard it.": {
+   "mood": "A post within a post. Taken seriously. Entirely.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Cinder warms me through, clear mornings. Takes three hours. Never asked. Never moved, either.": {
+   "mood": "Duration logged. A rest before 'Never moved, either'. Small, and meant.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Was told to hold it. Held it. Nobody said how long. One of them begged my pardon.": {
+   "mood": "Full report. The begged pardon surprised her. It barely shows.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Nine arrows. Out of the north wall. Straightened. Wall's fine.": {
+   "mood": "Stores handed over. The wall gets a word as well.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Whetted your blade. On my forearm. Saves the walk.": {
+   "mood": "Practical. Nothing remarkable about a forearm. Moves on.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Pebble. It's from the same block. Don't make a thing of it.": {
+   "mood": "Held out flat, eyes elsewhere. 'The same block' carries all of it.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "One septim. Stood on it ninety winters. It's a bit flat.": {
+   "mood": "Condition stated: flat. Given regardless.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You knocked. Come in. That's a joke, Relief. I know two.": {
+   "mood": "Straight face. 'That's a joke' is information. So is 'two'.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "That's the moss. Joined up eighty winters ago. Never missed a watch.": {
+   "mood": "One caution, for the moss's sake. Proud of the moss.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Lean, Relief. I've held up worse.": {
+   "mood": "An offer, made once. She'll not move and not mention it.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You grip. I'll hold. Safer that way round, Relief.": {
+   "mood": "Hand open, and kept open. 'Safer' is for his sake.",
+   "pace": "very slow",
+   "volume": "quiet"
+  },
+  "You see the others, evenings. That's called rounds. You're good at rounds.": {
+   "mood": "Approval, sentry to sentry. No edge in it anywhere.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Three hundred winters, Relief. Nothing to report.": {
+   "mood": "The whole tour, handed in. A long rest in the middle.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Read their list. It's two names short. My lady's hurt. Told her we came with the castle.": {
+   "mood": "Clerical error. Then lower, for the lady. Already seen to.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The ones that turn their heads aren't me. Undignified. I've spoken to them.": {
+   "mood": "Disowns the neighbors. A word has been had.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Great door opens now. Good. I'd been facing it on trust.": {
+   "mood": "Tries the word 'opens'. A rest. 'On trust' is dry.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "All seated. One standing. Nobody missing.": {
+   "mood": "A headcount. 'Nobody missing' set down like a full cup.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "This way, Relief. Eleven paces. It's not a drill.": {
+   "mood": "Distance given, so he needn't wonder. Last sentence nearer.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Only at the far end. Took me a century.": {
+   "mood": "Trade advice. A century, in passing. Her hands still empty.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Hardly used. They've only held the one thing.": {
+   "mood": "Looks them over. A rest after 'Hardly used'. Lets them be.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "When the lady's sad. Don't tell her. She'd be sadder.": {
+   "mood": "A symptom, stated. 'Don't tell her' is the order.",
+   "pace": "very slow",
+   "volume": "quiet"
+  },
+  "Stone holds it till morning. That's just a fact about stone.": {
+   "mood": "Insists on 'fact'. The insisting gives her away. Slightly.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "One fire. Chairs. Somebody's shawl on one. Worth holding, then.": {
+   "mood": "Inventory, taken in wonder. One item, one rest.",
+   "pace": "very slow",
+   "volume": "quiet"
+  },
+  "Two, then. I haven't done the left side.": {
+   "mood": "Extension granted. Still looking. Has not turned her head.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I stand relieved. ...Give me a moment. I've never had one.": {
+   "mood": "Drill words, exact. A long gap. Then no drill at all.",
+   "pace": "very slow",
+   "volume": "quiet"
+  },
+  "You have the watch. ...So that's what shoulders do.": {
+   "mood": "Handed over by the book. Gap. 'Shoulders' is a discovery.",
+   "pace": "very slow",
+   "volume": "quiet"
+  },
+  "Heard a noise, Relief. It was you. Go to bed.": {
+   "mood": "On watch, voice down for sleepers. Cause found. Matter closed.",
+   "pace": "slow",
+   "volume": "low"
+  },
+  "Feet apart. Shoulders down. Ten, from now.": {
+   "mood": "Calling the line. Steady as a drum. It carries.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Left one. He started it.": {
+   "mood": "Call it. Then the charge against the dummy, same tone.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Left dummy. He's not looking.": {
+   "mood": "Call it. The second sentence is a useful tip.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Middle one. He's smirking.": {
+   "mood": "Call it. The smirk is a plain observation.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Middle. He's expecting the left.": {
+   "mood": "Call it. Inside information on the dummy, given freely.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Right one. He saw everything.": {
+   "mood": "Call it. A witness, to be dealt with.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Right dummy. He'll deny it.": {
+   "mood": "Call it. The denial is noted in advance.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Near target. No excuses.": {
+   "mood": "Call it. 'No excuses' without malice.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Nearest one. It's been rude.": {
+   "mood": "Call it. An old insult, on the record.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Far target. Breathe out first.": {
+   "mood": "Call it long. Slow down for the breath.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "The far one. It won't move. I've watched it.": {
+   "mood": "Call it long. Vouches for the target in person.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "High one. Chin up.": {
+   "mood": "Call it upward. It's only about the chin.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "High target. It thinks it's safe.": {
+   "mood": "Call it upward. The target has been misinformed.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Shield up. Nobody's coming. Hold it anyway.": {
+   "mood": "Order for the shield. Then the truth. Then the order again.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Guard up. He's thinking about it.": {
+   "mood": "Order. Then why. The dummy is under suspicion.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "Held.": {
+   "mood": "One word. From her, a decoration.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Like a door.": {
+   "mood": "There is no higher comparison. Level all the same.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Counted.": {
+   "mood": "A tally mark. Already looking at the next.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Clean.": {
+   "mood": "One word. A shade warmer than the tally.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "That'll do.": {
+   "mood": "High praise, at the usual height.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Heard that land.": {
+   "mood": "Stone hears well. A short nod in it.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Good. Next.": {
+   "mood": "Two words, two strokes. The first one is meant.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Straight.": {
+   "mood": "What she'd say of a wall. Full marks.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Wrong one. Good hit, though.": {
+   "mood": "Correction first. Credit after. Fair.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Not him. He's innocent.": {
+   "mood": "Speaks up for the dummy. Doesn't scold the man.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "That's the other left.": {
+   "mood": "No blame. It happens to recruits. And to statues.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "It hasn't moved. You can.": {
+   "mood": "Wait. State it. Wait again.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Still there. So am I.": {
+   "mood": "No pressure. She has the whole winter.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "That's the round. Breathe. One of us should.": {
+   "mood": "Round closed. Voice down again. The last sentence is dry, and true.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Off the floor. Count's stopped. The floor isn't going anywhere.": {
+   "mood": "Stands down at once. The floor will keep.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Over, then. The dummies won't talk.": {
+   "mood": "Ended on his word. The dummies' silence guaranteed.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Smith's braced the bed. Never lain down before. I'll take the door side.": {
+   "mood": "Practical to the end. 'Never lain down' put down with care.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Low count. The dummies are encouraged. Come back and worry them.": {
+   "mood": "Result, read out. 'Come back' is the kind part.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Under half. Everybody starts there. I started as a block.": {
+   "mood": "Result, with precedent: herself. Encouragement, by her standards.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Better than half. You'd hold a quiet door.": {
+   "mood": "Result, held up against a real night. Level.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Most of them. I'd stand a watch next to you.": {
+   "mood": "The most she can say. 'Next to you' put down with care.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Ten. Nothing to report.": {
+   "mood": "Her own report, given away to him. Don't explain it.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Won. Nobody hurt. I looked for a fault. Still looking.": {
+   "mood": "Searched it for faults. None. This unsettles her.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Won it. Nobody'll carve it. Still won.": {
+   "mood": "No ornament. Stands firm on 'Still won'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Lost that one. Castle's standing. You're standing. Start from there.": {
+   "mood": "Loss stated once. Then two things still upright. No pity.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Hardly a candle out. They saw it coming. Still came.": {
+   "mood": "Assessment. A rest. 'Still came' is respect, for fools.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Dark down there last night. Candles are the Warden's. Not asking. It suited you.": {
+   "mood": "Not her department. Not asking. Approves of the dark regardless.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Nearly all of them ran. I'd know them again. From behind.": {
+   "mood": "Would swear to it. A rest before 'From behind'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "His lordship walked. Out of step. Nobody stayed to tell him.": {
+   "mood": "A drill sergeant's pain at 'out of step'. Then sorry for him.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Long one, last night. I've stood shorter winters.": {
+   "mood": "One long night against many longer. Stands easy at 'winters'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Over quickly. I blinked. No more blinking on watch.": {
+   "mood": "Owns the lapse. One blink. Has reprimanded herself.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I have held a breach against four hundred.": {
+   "mood": "Present the figure. Await the usual effect.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Held a door. Nobody came. Three hundred winters.": {
+   "mood": "Laid beside the other's figure, not against it. Rests between.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "That is harder.": {
+   "mood": "Yield the point at once, soldier to soldier.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "It was a good door.": {
+   "mood": "Loyal to a door. As soft as she goes.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Nothing against stone. It's only, you can't beat iron.": {
+   "mood": "Trying to be nice about it. Failing by 'iron'. Hammer already up.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "Iron rusts.": {
+   "mood": "Two words. The view of stone in general.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You take that back.": {
+   "mood": "Wounded, on iron's behalf. Up to her full height.",
+   "pace": "brisk",
+   "volume": "raised"
+  },
+  "When it stops.": {
+   "mood": "Prepared to wait for rust. No heat in it.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You never once turned round, in all those winters.": {
+   "mood": "Not a reproach. She has wondered about it, and says only this.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Not my side, my lady.": {
+   "mood": "To the lady, with respect. Which way she faces is settled.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I used to wave to you, every New Life.": {
+   "mood": "Told lightly. She never expected an answer, and doesn't now.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Saw the shadow. Waved back. Small one.": {
+   "mood": "Three facts, each smaller than the last. The last one tender.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Stand as you are. I'm only measuring.": {
+   "mood": "Tape out, pins in. Reaching up, for once.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I'm good at that.": {
+   "mood": "Asked to hold still. Entirely qualified.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "You're the best I've measured who wasn't finished.": {
+   "mood": "Real praise, tape still up. 'Finished' meant as she always means it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I'm finished. Masons signed the base.": {
+   "mood": "Corrects the record. There is a signature.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I can't see a thing from this candle. It's all wall.": {
+   "mood": "A flame that shows her nothing. Cheerful grumble at the wax.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "That's my back.": {
+   "mood": "Identifies the wall. No offence taken.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Oh. Well. It's a lovely wall.": {
+   "mood": "'Oh' is the penny dropping. Then gallant about it, love.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It's been said.": {
+   "mood": "Modest. Somebody did say it. She has the date.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I do the pots. Maud does the candles. You'll want it to stay that way round.": {
+   "mood": "House rules, once. Eyes on the pot.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You'd want to ask Maud about that. I only do the end you eat.": {
+   "mood": "Plain, no garnish. Already turning back to the stove.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Maud will know. She always does. It's unsettling, until it isn't.": {
+   "mood": "Flat, till the last bit lets something slip.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I leave the lady her soup. It comes back with ice on, and a compliment. Ask Maud, she sees it go.": {
+   "mood": "A cook's respect for a customer who tries. Small shrug.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "You came back up. Good. I'd put a plate by for you, either way.": {
+   "mood": "'Good' is all the fuss there'll be. Hands wiped.",
+   "pace": "even",
+   "volume": "quiet"
+  },
+  "Maud says I'm to learn which ones not to blow out.": {
+   "mood": "Proud to have been told. Going through them in her head.",
+   "pace": "quick",
+   "volume": "even"
+  },
+  "Ask Maud. I was nine years in rope. I could tell you about rope.": {
+   "mood": "Eager. She'd be so glad if anybody asked about rope.",
+   "pace": "quick",
+   "volume": "even"
+  },
+  "The lady sighed in the passage and that was eleven candles. I'm not cross. Ask Maud. She's cross.": {
+   "mood": "Says she isn't cross, rather fast. Eleven is a lot.",
+   "pace": "quick",
+   "volume": "even"
+  },
+  "Maud has it. She can't see it, but she has it.": {
+   "mood": "Careful to get it right. Hears how it sounded. Carries on.",
+   "pace": "quick",
+   "volume": "even"
+  },
+  "We left one in the window for you. All night. It never even leaned.": {
+   "mood": "All in one go, so her voice holds. Slower for 'never'.",
+   "pace": "brisk",
+   "volume": "quiet"
+  },
+  "I came in by the back window. I leave by the front door, in a year and a day. I signed for it.": {
+   "mood": "Reciting her terms, wry. Satisfied with the signature.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "That's for her ladyship to say. I find I don't mind.": {
+   "mood": "Flat and content. A touch too smoothly content.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Nine years I robbed houses and never minded a statue. I mind one of these. Ask her ladyship.": {
+   "mood": "A trade opinion. Goes lower at 'I mind one of these'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Her ladyship has just put down her glass. No, you can't see it from here. Ask her.": {
+   "mood": "Perfectly easy about it. Her head's turned that way already.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I lay and listened to them last night. I used to think we were quiet.": {
+   "mood": "On the other side of it now. Shakes her head, drily.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I was at the back, with the lamp. There's always one at the back.": {
+   "mood": "Owning up. Grave for four words. Then it slips.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I could tell you. She'd rather it was her.": {
+   "mood": "Sorry about it. Dying to tell. Doesn't.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The lady says good evening to me as if I'd been invited. Her ladyship says I was. Do ask her.": {
+   "mood": "Touched, aiming for solemn. Collects herself at 'Do ask her'.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Her ladyship will know. She's the only one who ever counted me.": {
+   "mood": "Solemn as she can. The second half's pure gratitude.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "There'll have been one at the back again last night. I hope he got home.": {
+   "mood": "Thinking of him out there in the snow. Quite grave, this time.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Don't get up. I'm only the one who minds the towels.": {
+   "mood": "Half turned to go. Asks only to be overlooked.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "The lady went by and I was a window for an hour. Ask Linn. She looked through me.": {
+   "mood": "From a long way off. An hour as a window was restful.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I could say, but it would come out all water. Ask Linn.": {
+   "mood": "Mildly sorry. Thinning out by 'Ask Linn'.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Linn's listening. Say it to any cup.": {
+   "mood": "Passes it on, as if carrying something full to the brim.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You'll be stiff this morning. There's a warm towel. I can't do warm. I asked the fire to.": {
+   "mood": "Kindness, folded small. A rest before 'I asked the fire to'.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "I measured her twice and she came out different. She says it depends on the winter. I've left room on the page.": {
+   "mood": "Tape in hand, beaten by it. Small stop before 'I've left room'.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I come from a country of fire. She is a winter. By every precedent we are at war. She asked whether I was comfortable. Nobody had asked me that before.": {
+   "mood": "Declare the war. Then report one kind question. Do not recover.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I can't see her at all, love. I go by which of mine are holding their breath. Last night it was the row by the garden door, one after another. She was only saying goodnight.": {
+   "mood": "Following it along the row. Bit of awe. Goodnight's the soft part.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I asked her in to the fire. She said it was a handsome fire and she'd only put it out. That's MANNERS. I've had customers spit in it.": {
+   "mood": "Floored by a bit of courtesy. 'MANNERS' rattles the tongs.",
+   "pace": "brisk",
+   "volume": "raised"
+  },
+  "She received me in the garden, and did so hope I hadn't had far to come. I live in the cellar, darling. I heard myself say it had been no trouble at all.": {
+   "mood": "Out-mannered at last. Recounts her own defeat with admiration.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I said we must be sisters, since we're the same water. She thought about it for two days. Then she said, perhaps cousins.": {
+   "mood": "She was sure. 'Perhaps cousins' is also an answer. She likes it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "There isn't a seam on her. There's one crack. I've offered thread. I've offered gold. She says it's what holds her up. I've known people like that.": {
+   "mood": "One maker's awe of another. Finds the crack and goes gentle.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "At last, a soldier. I inspected her post for one hour and found nothing. Then she inspected mine. We do not speak of the buckle.": {
+   "mood": "Salute. Read out both inspections. Close the file on the buckle.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I stood one of mine at her feet, for company. Three nights and not a word. The fourth night she'd moved it out of the draft for me.": {
+   "mood": "Patient, night by night. That last bit's the treasure, love.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I went to walk through her, same as I do everybody. She said, \"No.\" I went ROUND. I've not gone round a thing in four thousand years.": {
+   "mood": "Stopped dead, first time since she died. Impressed. 'ROUND' says how much.",
+   "pace": "brisk",
+   "volume": "raised"
+  },
+  "One of the statues has told me to stand up straight. Two governesses and an Emperor's mother failed at that, darling. I stood up straight.": {
+   "mood": "Still faintly stunned. Sits up a little for the last sentence.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I told her that I wear stone away. It seemed fair to say so first. She moved her foot a little, so that I could reach.": {
+   "mood": "Fair warning, given. The foot is a present, and she knows it.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I've read the guard's orders. The man quite plainly meant his wife.": {
+   "mood": "An indiscretion, held between two fingers. She does know better.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "We all KNOW. Nobody's to tell the lady.": {
+   "mood": "Trying to hush the room, and louder than it. Means it kindly.",
+   "pace": "brisk",
+   "volume": "raised"
+  },
+  "And does the guard know?": {
+   "mood": "The one question that matters. Idleness put aside for it.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Since the first day. She has overruled him.": {
+   "mood": "Report it with approval. Uphold the ruling. Voice down.",
+   "pace": "even",
+   "volume": "quiet"
+  },
+  "She asked after my health.": {
+   "mood": "Stunned. Set it down like something that might go off.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Who did, love?": {
+   "mood": "Half listening. Then not half at all.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "The lady. I said I'm DEAD. She said she did hope it would pass.": {
+   "mood": "Baffled. 'DEAD' at full size, then it all goes gentle.",
+   "pace": "even",
+   "volume": "raised"
+  },
+  "There's a cushion on his chair. There's another one under the chair.": {
+   "mood": "Strictly between ourselves. A small stop before the second cushion.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "That was the lady. I have let them stand.": {
+   "mood": "Confess to mercy. Be brief about it.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Have you?": {
+   "mood": "Takes the pins out to hear that again. Warm.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I looked at them all night. I would have been awake regardless.": {
+   "mood": "Admit the cost. Deny the cost. Take one breath for both.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "There's somebody hums in the hall after dark, and it isn't a Brunn.": {
+   "mood": "Brings it out like the good biscuits. Loves a mystery.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It's the lady. It stops in the middle.": {
+   "mood": "She knew. Nobody had asked her until now.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "In the middle of what?": {
+   "mood": "Leaning right in now. Tea going to waste.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "A dance. Then the roof came in.": {
+   "mood": "In the order it happened. First the one, then the other.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "The cook has only stepped out. She'll want her apron when she's back.": {
+   "mood": "Minding an apron for somebody. She expects her any minute.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "How long has she been out?": {
+   "mood": "Careful now. Needle stopped. Nobody's to put her right.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Three hundred winters. She'll have stopped to talk.": {
+   "mood": "No alarm. The cook does talk.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "I'll put a new string on it, then.": {
+   "mood": "The kindest thing to hand, so she does it. Thread's already chosen.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "You've left the balcony open, my lady.": {
+   "mood": "Reported, with respect. Not for the first time.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Only on the latch. The evening so seldom gets to come indoors.": {
+   "mood": "Excuses the evening, as one would a shy guest.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "It's in.": {
+   "mood": "Two words. The evening has been counted.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Doesn't one tire of simply standing there?": {
+   "mood": "Sincerely wondering. She has never stood for long in her life.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Did once. Eighty winters back.": {
+   "mood": "Dated, like a battle. An incident is implied.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "And what did you do, darling?": {
+   "mood": "Drawn in, in spite of herself. Leans forward by a cushion.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Stood on the other foot.": {
+   "mood": "The whole adventure. A rest after it, for effect on nobody.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "What do you do when nobody comes?": {
+   "mood": "She really asks. Nobody coming is most of the time.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Stand.": {
+   "mood": "One word. That's all of it.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "And when somebody comes?": {
+   "mood": "One answer leads to the next question. She waits for it.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Stand closer.": {
+   "mood": "Two words. The second one is hers, and meant.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "I wrote one invitation, once, and never sent it. How good of you all to come.": {
+   "mood": "Looks at every chair. All taken. Level until 'to come'.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Guarded a great many toasts. Never been handed one.": {
+   "mood": "Cup held as if on loan. Last word put down with care.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Nine days. And he's still complaining about it. I do admire stamina in a man.": {
+   "mood": "Scandalized for two words. Then sinks back into the cushions.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The bats came in all at once tonight, darling, and nobody was joking. Six lamps on the coast road, and the one in front has a list. We're all on it. I'm fourth.": {
+   "mood": "Still lounging, but the glass is down. 'Fourth' rather stings.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "That's your coat done. I put in pockets. Two you'll find, and one you won't.": {
+   "mood": "Mumbled round a pin, till 'pockets'. Pockets she's proud of.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Not yet. I only like to know that it's there.": {
+   "mood": "Still writing. Stop at the comma. Then honest, eyes down.",
+   "pace": "slow",
+   "volume": "quiet"
+  },
+  "Then it is understood.": {
+   "mood": "Close the file. Remain exactly where you are.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "No. It tickles. The others think I'm brave.": {
+   "mood": "Thread between her teeth. A confidence about nothing much. Steady wrist.",
+   "pace": "unhurried",
+   "volume": "quiet"
+  },
+  "Near the fire I'm nearly here. Don't make that face. It's the best news I've had since the gate.": {
+   "mood": "Good news, told straight. Go easy for his face, then on.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "I sang last night. It was snowing and I forgot that you were indoors. Did it come through the wall?": {
+   "mood": "She forgets what walls do. She does want to know.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "Held this hall until the roof came in. Then the garden. Couldn't describe either. Had my back to them.": {
+   "mood": "Stated, eyes on the door. It has only now struck her.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Haldrek stood under my blade to see if it was true. It was true. I've told him he can just ask.": {
+   "mood": "Pride first, then the fright. 'Son' slips out soft.",
+   "pace": "even",
+   "volume": "even"
+  },
+  "Her in the well walked through me to see if she could. She could. She said it was like walking through a stove.": {
+   "mood": "Still sore. Bite off 'She could'. Shut the door on it.",
+   "pace": "brisk",
+   "volume": "even"
+  },
+  "Tell the candle which place you want kept. It tells the candle woman and she tells me. She writes it all down twice, because of me.": {
+   "mood": "How a thing works, in order. The dislike is just the end.",
+   "pace": "unhurried",
+   "volume": "even"
+  },
+  "The seamstress and I get on beautifully. She doesn't ask what I was, and I don't ask what she's made of.": {
+   "mood": "Two discreet women. The faintest pause between the halves.",
+   "pace": "slow",
+   "volume": "even"
+  },
+  "Morning, Relief. Nothing got in. You turned over four times. Didn't write it down.": {
+   "mood": "Night report, bedside. One item left off it on purpose.",
+   "pace": "slow",
+   "volume": "quiet"
+  }
+ }
+}

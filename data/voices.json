@@ -1,0 +1,1450 @@
+{
+  "_": [
+    "Who sounds how. Written by hand; tools/voice.py reads it and changes only \"chosen\". SPOILERS.",
+    "Everybody here is an adult and sounds like one. No two alike. Only voices that a speech model brings along itself, or mixtures of those: never a recording of anybody, never an actor of the game.",
+    "kokoro: three voices to choose from. mix: the model's own voices and how much of each; speed; pitch in half tones; lang: whose English. xtts: one or two of that model's own voices, for a PC that has it.",
+    "notes: mood, pace and volume by the kind of line; lines: the same for one line, by how it begins. A fourth word says from where, if not from right here (the names under where). A note for the whole line in data/voice-notes.json comes before both. rest: how long three dots in a line are, in seconds. greeting: what the choosing is done with; nothing here means her ordinary greeting, which is in no way a secret."
+  ],
+  "pace": {
+    "very slow": 0.88,
+    "slow": 0.93,
+    "unhurried": 0.97,
+    "even": 1.0,
+    "brisk": 1.04,
+    "quick": 1.08
+  },
+  "volume": {
+    "low": -5.0,
+    "quiet": -2.5,
+    "even": 0.0,
+    "raised": 2.0,
+    "loud": 4.0
+  },
+  "rest": 0.5,
+  "where": {
+    "behind ice": {
+      "from": 120,
+      "to": 1700,
+      "echo": 0.5,
+      "much": 0.35
+    },
+    "down a hall": {
+      "from": 250,
+      "to": 3000,
+      "echo": 2.2,
+      "much": 0.5
+    },
+    "through a wall": {
+      "from": 90,
+      "to": 750,
+      "echo": 0.4,
+      "much": 0.2
+    }
+  },
+  "say": {
+    "Hakkeld": "Hahkelt",
+    "Haldrek": "Haldreck",
+    "Azhkarra": "Ash-karra",
+    "Arkay": "Arkay",
+    "Stendarr": "Stendar",
+    "Brunns": "Bruns",
+    "Brunn": "Brun",
+    "Hrodgir": "Rodgeer",
+    "Tallowmound": "Tallow-mound",
+    "Sigga": "Sigga",
+    "Kyn": "Kin",
+    "septims": "septims",
+    "Septims": "Septims",
+    "consomme": "consomm\u00e9",
+    "3E 390": "three ninety",
+    "Solitude": "Solitude",
+    "Kynreeve": "Kinreeve"
+  },
+  "voices": {
+    "TM_VoxEira": {
+      "age": 35,
+      "pitch": "middling, soft-edged",
+      "pace": "unhurried",
+      "accent": "gentle southern English",
+      "warmth": "very warm, close to",
+      "how": "Somebody talking with pins in her mouth and all the time in the world. She smiles with her voice, never with her face. The sad things come out as lightly as the rest.",
+      "greeting": null,
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "bf_emma",
+          "speed": 0.93,
+          "pitch": -0.6,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "bf_emma:55+af_heart:45",
+          "speed": 0.92,
+          "pitch": -0.8,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "bf_isabella:60+bf_emma:40",
+          "speed": 0.92,
+          "pitch": -0.4,
+          "lang": "en-gb"
+        }
+      ],
+      "xtts": [
+        "Gitta Nikolina",
+        "Alison Dietlinde"
+      ],
+      "notes": {
+        "talk": [
+          "fond, hands busy",
+          "unhurried",
+          "quiet"
+        ],
+        "others": [
+          "amused, a little proud of them",
+          "unhurried",
+          "quiet"
+        ],
+        "after": [
+          "pleased and hiding it",
+          "unhurried",
+          "quiet"
+        ],
+        "gift": [
+          "shy about it, brisk to cover that",
+          "even",
+          "quiet"
+        ],
+        "touch": [
+          "still, taking notes",
+          "slow",
+          "low"
+        ],
+        "held": [
+          "barely moving",
+          "slow",
+          "low"
+        ],
+        "wake": [
+          "tender, matter of fact",
+          "slow",
+          "low"
+        ],
+        "toast": [
+          "smiling round the table",
+          "unhurried",
+          "even"
+        ],
+        "one": [
+          "very simply",
+          "slow",
+          "low"
+        ],
+        "two": [
+          "very simply",
+          "slow",
+          "low"
+        ],
+        "three": [
+          "very simply",
+          "slow",
+          "low"
+        ],
+        "night": [
+          "half awake, soft",
+          "slow",
+          "low"
+        ],
+        "chat": [
+          "light, across a table",
+          "unhurried",
+          "quiet"
+        ]
+      },
+      "lines": {
+        "That's the kindest thing": [
+          "holding very still, so as not to spill it",
+          "slow",
+          "low"
+        ]
+      }
+    },
+    "TM_VoxAzhkarra": {
+      "age": 42,
+      "pitch": "low and level",
+      "pace": "even, every word set down separately",
+      "accent": "clipped, formal English",
+      "warmth": "cool, and hotter underneath than she would like known",
+      "how": "A sergeant reading out a report, who respects the person she is reading it to. No contractions, no smile. When something moves her she gets shorter, not softer.",
+      "greeting": null,
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "bf_isabella",
+          "speed": 1.0,
+          "pitch": -3.0,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "af_kore:60+bf_isabella:40",
+          "speed": 0.98,
+          "pitch": -2.0,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "bf_alice",
+          "speed": 0.98,
+          "pitch": -3.4,
+          "lang": "en-gb"
+        }
+      ],
+      "xtts": [
+        "Tanja Adelina",
+        "Alexandra Hisakawa"
+      ],
+      "notes": {
+        "talk": [
+          "reporting",
+          "even",
+          "even"
+        ],
+        "others": [
+          "an assessment",
+          "even",
+          "even"
+        ],
+        "after": [
+          "annoyed at a mystery",
+          "even",
+          "even"
+        ],
+        "gift": [
+          "giving an order that is a present",
+          "even",
+          "even"
+        ],
+        "touch": [
+          "formal, and very aware of it",
+          "slow",
+          "quiet"
+        ],
+        "held": [
+          "wondering, and admitting it",
+          "slow",
+          "low"
+        ],
+        "wake": [
+          "on duty",
+          "even",
+          "quiet"
+        ],
+        "toast": [
+          "parade ground, small",
+          "even",
+          "raised"
+        ],
+        "one": [
+          "precise, because it matters",
+          "unhurried",
+          "quiet"
+        ],
+        "two": [
+          "precise, because it matters",
+          "unhurried",
+          "quiet"
+        ],
+        "night": [
+          "wide awake",
+          "even",
+          "quiet"
+        ],
+        "chat": [
+          "correcting something",
+          "even",
+          "even"
+        ]
+      },
+      "lines": {
+        "The tenant leaves glasses": [
+          "counting offences",
+          "slow",
+          "even"
+        ],
+        "...Yes. That one.": [
+          "caught out",
+          "slow",
+          "low"
+        ],
+        "Six of them.": [
+          "deeply insulted",
+          "even",
+          "raised"
+        ]
+      }
+    },
+    "TM_VoxMaud": {
+      "age": 45,
+      "pitch": "middling, with a chuckle under it",
+      "pace": "easy, drifting",
+      "accent": "country, west of anywhere",
+      "warmth": "warm as a kitchen",
+      "how": "She talks as if you had been sitting there all afternoon. Nosy, comfortable, never in a hurry. She looks slightly past him, and one can hear it.",
+      "greeting": null,
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "bf_lily:50+af_heart:50",
+          "speed": 0.95,
+          "pitch": -0.9,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "af_heart",
+          "speed": 0.94,
+          "pitch": -0.8,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "bf_lily:40+af_bella:60",
+          "speed": 0.95,
+          "pitch": -1.1,
+          "lang": "en-gb"
+        }
+      ],
+      "xtts": [
+        "Tammy Grit",
+        "Rosemary Okafor"
+      ],
+      "notes": {
+        "talk": [
+          "chatty, half to her candles",
+          "unhurried",
+          "even"
+        ],
+        "others": [
+          "gossip, meant kindly",
+          "even",
+          "even"
+        ],
+        "after": [
+          "tickled",
+          "even",
+          "even"
+        ],
+        "gift": [
+          "conspiring",
+          "unhurried",
+          "quiet"
+        ],
+        "touch": [
+          "surprised and pleased",
+          "unhurried",
+          "quiet"
+        ],
+        "held": [
+          "quite sure",
+          "slow",
+          "low"
+        ],
+        "wake": [
+          "cosy",
+          "unhurried",
+          "quiet"
+        ],
+        "toast": [
+          "fond, to somebody nobody else can see",
+          "unhurried",
+          "even"
+        ],
+        "one": [
+          "plain, no teasing in it",
+          "slow",
+          "quiet"
+        ],
+        "two": [
+          "plain, no teasing in it",
+          "slow",
+          "quiet"
+        ],
+        "night": [
+          "cosy, down the stairs",
+          "unhurried",
+          "low"
+        ],
+        "chat": [
+          "cheerful",
+          "even",
+          "even"
+        ]
+      },
+      "lines": {
+        "...You. It was going": [
+          "found out, and glad",
+          "slow",
+          "low"
+        ]
+      }
+    },
+    "TM_VoxGudrun": {
+      "age": 48,
+      "pitch": "low and wide",
+      "pace": "brisk, in blows",
+      "accent": "broad and northern",
+      "warmth": "a big fire in a small room",
+      "how": "A foreman. She shouts at tools so they will hear, and forgets to stop when she turns round. Entirely serious about flues and invoices. When she is gentle it takes her by surprise.",
+      "greeting": null,
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_sarah",
+          "speed": 1.05,
+          "pitch": -2.8,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "af_alloy:50+af_bella:50",
+          "speed": 1.04,
+          "pitch": -2.6,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "af_bella:60+af_sarah:40",
+          "speed": 1.05,
+          "pitch": -3.0,
+          "lang": "en-us"
+        }
+      ],
+      "xtts": [
+        "Brenda Stern",
+        "Maja Ruoho"
+      ],
+      "notes": {
+        "talk": [
+          "holding forth over the anvil",
+          "brisk",
+          "raised"
+        ],
+        "others": [
+          "holding forth, fairly",
+          "brisk",
+          "raised"
+        ],
+        "after": [
+          "overjoyed",
+          "quick",
+          "loud"
+        ],
+        "gift": [
+          "practical",
+          "brisk",
+          "even"
+        ],
+        "touch": [
+          "cheerful, then careful",
+          "even",
+          "even"
+        ],
+        "held": [
+          "careful with something breakable",
+          "slow",
+          "quiet"
+        ],
+        "wake": [
+          "shy, for once",
+          "unhurried",
+          "quiet"
+        ],
+        "toast": [
+          "to the whole valley",
+          "even",
+          "loud"
+        ],
+        "one": [
+          "her real voice, which is quiet",
+          "unhurried",
+          "quiet"
+        ],
+        "two": [
+          "her real voice, which is quiet",
+          "unhurried",
+          "quiet"
+        ],
+        "night": [
+          "fast asleep and still at work",
+          "slow",
+          "low"
+        ],
+        "chat": [
+          "over the noise of a forge that is not on",
+          "brisk",
+          "raised"
+        ]
+      },
+      "lines": {
+        "...He kept the goat.": [
+          "undone by it",
+          "slow",
+          "quiet"
+        ],
+        "Like being paid": [
+          "wonder",
+          "slow",
+          "quiet"
+        ],
+        "...Could be any of us": [
+          "small voice",
+          "unhurried",
+          "quiet"
+        ],
+        "Did I? ...Never got": [
+          "remembering",
+          "unhurried",
+          "even"
+        ]
+      }
+    },
+    "TM_VoxQuintilla": {
+      "age": 38,
+      "pitch": "low, and slides about",
+      "pace": "languid",
+      "accent": "old money, old empire",
+      "warmth": "amused; the warmth is under the third cushion",
+      "how": "She has been the best company at dull parties for two hundred years. Every sentence leans back in its chair. She never once hurries to the joke, and never laughs at it.",
+      "greeting": null,
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_bella:55+bf_emma:45",
+          "speed": 0.88,
+          "pitch": -2.4,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "bf_alice:50+bf_isabella:50",
+          "speed": 0.88,
+          "pitch": -2.8,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "af_bella",
+          "speed": 0.87,
+          "pitch": -2.4,
+          "lang": "en-gb"
+        }
+      ],
+      "xtts": [
+        "Henriette Usha",
+        "Barbora MacLean"
+      ],
+      "notes": {
+        "talk": [
+          "entertaining a guest",
+          "slow",
+          "even"
+        ],
+        "others": [
+          "faultlessly polite",
+          "slow",
+          "even"
+        ],
+        "after": [
+          "a connoisseur",
+          "slow",
+          "quiet"
+        ],
+        "gift": [
+          "behind a fan",
+          "slow",
+          "quiet"
+        ],
+        "touch": [
+          "taken aback, elegantly",
+          "slow",
+          "quiet"
+        ],
+        "held": [
+          "quite sincere, for a moment",
+          "very slow",
+          "low"
+        ],
+        "wake": [
+          "through a drawn curtain",
+          "slow",
+          "low"
+        ],
+        "toast": [
+          "two words, meant",
+          "slow",
+          "quiet"
+        ],
+        "one": [
+          "the voice she has when nobody is watching",
+          "slow",
+          "low"
+        ],
+        "two": [
+          "the voice she has when nobody is watching",
+          "slow",
+          "low"
+        ],
+        "night": [
+          "from under a pillow",
+          "slow",
+          "low"
+        ],
+        "chat": [
+          "idly",
+          "slow",
+          "even"
+        ]
+      },
+      "lines": {
+        "Nine days! ": [
+          "delighted",
+          "unhurried",
+          "raised"
+        ],
+        "...All of them?": [
+          "two hundred years behind the news",
+          "very slow",
+          "low"
+        ]
+      }
+    },
+    "TM_VoxLinn": {
+      "age": 33,
+      "pitch": "clear, neither high nor low",
+      "pace": "runs on, stops, runs on",
+      "accent": "from no country",
+      "warmth": "curious first, warm a moment later",
+      "how": "A grown woman who came to talking late and thinks well of it. No guile and no baby talk: she says true things in the order in which they occur to her. A little echo of a deep place, but only in how calm she is.",
+      "greeting": null,
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_aoede",
+          "speed": 0.9,
+          "pitch": -0.7,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_aoede:70+af_nova:30",
+          "speed": 0.9,
+          "pitch": -0.9,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_river:40+af_aoede:60",
+          "speed": 0.89,
+          "pitch": -1.0,
+          "lang": "en-us"
+        }
+      ],
+      "xtts": [
+        "Asya Anara",
+        "Lilya Stainthorpe"
+      ],
+      "notes": {
+        "talk": [
+          "thinking aloud",
+          "unhurried",
+          "quiet"
+        ],
+        "others": [
+          "reporting a wonder",
+          "unhurried",
+          "quiet"
+        ],
+        "after": [
+          "repeating it carefully",
+          "unhurried",
+          "quiet"
+        ],
+        "gift": [
+          "holding it out",
+          "unhurried",
+          "quiet"
+        ],
+        "touch": [
+          "fascinated",
+          "slow",
+          "low"
+        ],
+        "held": [
+          "concentrating",
+          "slow",
+          "low"
+        ],
+        "wake": [
+          "has been listening all night",
+          "slow",
+          "low"
+        ],
+        "toast": [
+          "stating a fact",
+          "unhurried",
+          "quiet"
+        ],
+        "one": [
+          "quite still",
+          "slow",
+          "low"
+        ],
+        "two": [
+          "quite still",
+          "slow",
+          "low"
+        ],
+        "night": [
+          "coming up from a long way down",
+          "very slow",
+          "low"
+        ],
+        "chat": [
+          "mildly",
+          "unhurried",
+          "quiet"
+        ]
+      }
+    },
+    "TM_VoxIsveig": {
+      "age": 44,
+      "pitch": "low, very clear",
+      "pace": "unhurried",
+      "accent": "from nowhere on the map, a little foreign",
+      "warmth": "cool at first; warmer with every step the castle mends",
+      "how": "A grown woman who has had a great deal of time and has never raised her voice in it. Hardly any breath in it, and every word has its edges. She does not whisper and she does not sigh: she is there, or she is not.",
+      "greeting": "Good evening. You are up late.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "ff_siwis",
+          "speed": 0.93,
+          "pitch": -3.3,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "ff_siwis:65+bf_isabella:35",
+          "speed": 0.93,
+          "pitch": -3.4,
+          "lang": "en-us"
+        },
+        {
+          "mix": "if_sara:55+ff_siwis:45",
+          "speed": 0.93,
+          "pitch": -3.6,
+          "lang": "en-gb"
+        }
+      ],
+      "xtts": [
+        "Claribel Dervla",
+        "Alma Mar\u00eda"
+      ],
+      "notes": {
+        "talk": [
+          "composed, noticing everything",
+          "unhurried",
+          "even"
+        ],
+        "ruin": [
+          "cold and clear, from a long way in",
+          "slow",
+          "quiet"
+        ],
+        "sheltered": [
+          "cool, trying the words again",
+          "slow",
+          "quiet"
+        ],
+        "restored": [
+          "composed, nearly smiling",
+          "unhurried",
+          "even"
+        ],
+        "enchanted": [
+          "warm, and in no doubt about it",
+          "unhurried",
+          "even"
+        ],
+        "others": [
+          "a fair judge",
+          "unhurried",
+          "even"
+        ],
+        "after": [
+          "grave, then pleased",
+          "unhurried",
+          "even"
+        ],
+        "gift": [
+          "formal, and it matters to her",
+          "unhurried",
+          "quiet"
+        ],
+        "touch": [
+          "very still",
+          "slow",
+          "quiet"
+        ],
+        "held": [
+          "wondering at the warmth",
+          "slow",
+          "low"
+        ],
+        "wake": [
+          "wide awake, soft",
+          "slow",
+          "low"
+        ],
+        "toast": [
+          "old manners",
+          "unhurried",
+          "even"
+        ],
+        "one": [
+          "simple and near",
+          "slow",
+          "low"
+        ],
+        "two": [
+          "simple and near",
+          "slow",
+          "low"
+        ],
+        "three": [
+          "simple and near",
+          "slow",
+          "low"
+        ],
+        "night": [
+          "as snow falls",
+          "slow",
+          "low"
+        ],
+        "chat": [
+          "level",
+          "unhurried",
+          "even"
+        ]
+      }
+    },
+    "TM_VoxSteinvor": {
+      "age": 50,
+      "pitch": "the lowest of them all",
+      "pace": "slow, short sentences, rests between",
+      "accent": "none at all; plain as a wall",
+      "warmth": "dry; it comes late, and it is small, and it is meant",
+      "how": "A grown woman at her post. Level from the first word to the last. She does not lean on a joke, and one can miss it. A pause is not hesitation: she has finished.",
+      "greeting": "Evening. All quiet.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_kore:60+af_alloy:40",
+          "speed": 0.9,
+          "pitch": -3.8,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "af_kore:75+am_michael:25",
+          "speed": 0.9,
+          "pitch": -3.2,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_alloy:65+bf_isabella:35",
+          "speed": 0.89,
+          "pitch": -3.8,
+          "lang": "en-us"
+        }
+      ],
+      "xtts": [
+        "Narelle Moon",
+        "Zofija Kendrick"
+      ],
+      "notes": {
+        "talk": [
+          "reporting, dry",
+          "slow",
+          "even"
+        ],
+        "others": [
+          "a short verdict",
+          "slow",
+          "even"
+        ],
+        "after": [
+          "a short verdict, a shade warmer",
+          "slow",
+          "even"
+        ],
+        "drill": [
+          "counting, exact",
+          "even",
+          "raised"
+        ],
+        "raid": [
+          "taking stock",
+          "slow",
+          "even"
+        ],
+        "gift": [
+          "handing it over",
+          "slow",
+          "quiet"
+        ],
+        "touch": [
+          "not moving",
+          "very slow",
+          "quiet"
+        ],
+        "held": [
+          "at ease, for once",
+          "very slow",
+          "low"
+        ],
+        "wake": [
+          "has stood there all night",
+          "slow",
+          "quiet"
+        ],
+        "toast": [
+          "four words at the most",
+          "slow",
+          "even"
+        ],
+        "one": [
+          "off duty",
+          "very slow",
+          "low"
+        ],
+        "two": [
+          "off duty",
+          "very slow",
+          "low"
+        ],
+        "three": [
+          "off duty",
+          "very slow",
+          "low"
+        ],
+        "night": [
+          "low, by the door",
+          "very slow",
+          "low"
+        ],
+        "chat": [
+          "dry",
+          "slow",
+          "even"
+        ]
+      }
+    },
+    "TM_VoxRavenna": {
+      "age": 52,
+      "pitch": "dry, a little worn",
+      "pace": "even, as if from a list",
+      "accent": "official, from the south",
+      "warmth": "none on duty; some at the end of it",
+      "how": "She has read a great many reports and is reading one now. Tired feet. The last thing she says is the first thing all night that she means.",
+      "greeting": "Good evening. Is this a bad time?",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_kore",
+          "speed": 0.97,
+          "pitch": -1.8,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_river:50+bf_isabella:50",
+          "speed": 0.96,
+          "pitch": -2.0,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_nova:60+af_kore:40",
+          "speed": 0.96,
+          "pitch": -1.9,
+          "lang": "en-us"
+        }
+      ],
+      "xtts": [
+        "Annmarie Nele",
+        "Chandra MacFarland"
+      ],
+      "notes": {
+        "raid": [
+          "by the book",
+          "even",
+          "raised"
+        ]
+      },
+      "lines": {
+        "Every lamp burning": [
+          "taken aback",
+          "slow",
+          "even"
+        ],
+        "Out. All of you": [
+          "settling it",
+          "even",
+          "raised"
+        ]
+      }
+    },
+    "TM_VoxAldous": {
+      "age": 60,
+      "pitch": "a mild baritone",
+      "pace": "slow, a blessing at a time",
+      "accent": "soft northern preacher",
+      "warmth": "warm to everybody, whether they like it or not",
+      "how": "He has talked at a thousand bedsides and every one of them went well. Kind right through, and it makes no difference what is standing behind him.",
+      "greeting": "Good evening. Peace on this house.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "bm_lewis:50+bm_george:50",
+          "speed": 0.88,
+          "pitch": -0.6,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "bm_george",
+          "speed": 0.88,
+          "pitch": 0.3,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "bm_fable",
+          "speed": 0.88,
+          "pitch": -1.0,
+          "lang": "en-gb"
+        }
+      ],
+      "xtts": [
+        "Craig Gutsy",
+        "Royston Min"
+      ],
+      "notes": {
+        "blessing": [
+          "moved, serene",
+          "slow",
+          "even"
+        ]
+      }
+    },
+    "TM_VoxVero": {
+      "age": 40,
+      "pitch": "low, hard edge",
+      "pace": "brisk, no spare words",
+      "accent": "garrison",
+      "warmth": "cold",
+      "how": "She has given this order before, in worse places, to better people. Never shouts, because she never has to.",
+      "greeting": "Evening. Everybody in one piece?",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_nova",
+          "speed": 1.07,
+          "pitch": -2.0,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_alloy",
+          "speed": 1.06,
+          "pitch": -0.4,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_sarah:50+af_nova:50",
+          "speed": 1.07,
+          "pitch": -1.7,
+          "lang": "en-us"
+        }
+      ],
+      "xtts": [
+        "Sofia Hellen",
+        "Uta Obando"
+      ],
+      "notes": {
+        "orders": [
+          "a plan, being carried out",
+          "brisk",
+          "raised"
+        ]
+      }
+    },
+    "TM_VoxHildrun": {
+      "age": 74,
+      "pitch": "thin, sweet, a small shake",
+      "pace": "very slow",
+      "accent": "a village up the coast",
+      "warmth": "very warm",
+      "how": "An old woman who has climbed a hill with something in a cloth. She talks to the room, as one does to a room with somebody asleep in it.",
+      "greeting": "Evening, dear. Don't get up.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "bf_alice:60+bf_lily:40",
+          "speed": 0.8,
+          "pitch": -0.4,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "bf_lily",
+          "speed": 0.8,
+          "pitch": -0.8,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "af_nicole:40+bf_alice:60",
+          "speed": 0.82,
+          "pitch": 0.2,
+          "lang": "en-gb"
+        }
+      ],
+      "xtts": [
+        "Vjollca Johnnie",
+        "Nova Hogarth"
+      ],
+      "notes": {
+        "visit": [
+          "quietly delighted",
+          "slow",
+          "quiet"
+        ]
+      }
+    },
+    "TM_VoxHrodgir": {
+      "age": 81,
+      "pitch": "low, dry as a board",
+      "pace": "slow, with a pause to look at things",
+      "accent": "old Pale",
+      "warmth": "deep down and taken for granted",
+      "how": "He has said perhaps nine things a year, and this is this year. No self-pity whatever. He is only telling you where things are.",
+      "greeting": "Evening. Don't mind me.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "bm_george:60+bm_daniel:40",
+          "speed": 0.8,
+          "pitch": -2.4,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "bm_daniel",
+          "speed": 0.8,
+          "pitch": -2.6,
+          "lang": "en-gb"
+        },
+        {
+          "mix": "am_michael:50+bm_george:50",
+          "speed": 0.8,
+          "pitch": -3.0,
+          "lang": "en-gb"
+        }
+      ],
+      "xtts": [
+        "Baldur Sanjin",
+        "Viktor Menelaos"
+      ],
+      "notes": {
+        "old": [
+          "plain, unhurried, kind",
+          "slow",
+          "quiet"
+        ]
+      },
+      "lines": {
+        "Quite right.": [
+          "making it easy for you",
+          "slow",
+          "quiet"
+        ],
+        "He's in a mood": [
+          "confidential",
+          "slow",
+          "low"
+        ]
+      }
+    },
+    "TM_VoxSrvAslaug": {
+      "age": 35,
+      "pitch": "middling, flat",
+      "pace": "even",
+      "accent": "Dawnstar, harbor side",
+      "warmth": "dry, and entirely reliable",
+      "how": "She says a thing once. If there is a joke in it she leaves it on the table and goes back to her pots.",
+      "greeting": "Evening. Mind the pot, it's hot.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_sarah:50+af_kore:50",
+          "speed": 0.98,
+          "pitch": -0.6,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_river",
+          "speed": 0.97,
+          "pitch": -0.9,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_alloy:60+bf_isabella:40",
+          "speed": 0.98,
+          "pitch": -1.0,
+          "lang": "en-us"
+        }
+      ],
+      "xtts": [
+        "Daisy Studious"
+      ],
+      "notes": {
+        "first": [
+          "matter of fact",
+          "even",
+          "even"
+        ],
+        "refer": [
+          "matter of fact",
+          "even",
+          "even"
+        ],
+        "after": [
+          "glad, and practical about it",
+          "even",
+          "quiet"
+        ]
+      }
+    },
+    "TM_VoxSrvTove": {
+      "age": 33,
+      "pitch": "middling, a bit breathless",
+      "pace": "quick",
+      "accent": "inland farm",
+      "warmth": "eager",
+      "how": "A grown woman in a new trade, doing her best to get all of it right and say it before she forgets. Earnest, never girlish.",
+      "greeting": "Evening! Watch the wick, it spits.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_jessica:40+af_heart:60",
+          "speed": 1.08,
+          "pitch": -1.2,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_heart:60+af_nova:40",
+          "speed": 1.08,
+          "pitch": -0.6,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_jessica:50+af_sarah:50",
+          "speed": 1.07,
+          "pitch": -1.4,
+          "lang": "en-us"
+        }
+      ],
+      "xtts": [
+        "Gracie Wise",
+        "Camilla Holmstr\u00f6m"
+      ],
+      "notes": {
+        "first": [
+          "proud of it",
+          "quick",
+          "even"
+        ],
+        "refer": [
+          "wanting to be right",
+          "quick",
+          "even"
+        ],
+        "after": [
+          "moved",
+          "even",
+          "quiet"
+        ]
+      }
+    },
+    "TM_VoxSrvBerrit": {
+      "age": 39,
+      "pitch": "low, a rasp in it",
+      "pace": "unhurried, sizing you up",
+      "accent": "the road",
+      "warmth": "wry",
+      "how": "She used to come in by windows. Now she carries a tray, and has decided to find that funny.",
+      "greeting": "Evening. I used the door this time.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_bella:70+af_nicole:30",
+          "speed": 1.0,
+          "pitch": -2.4,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_bella:50+af_kore:50",
+          "speed": 0.98,
+          "pitch": -2.8,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_alloy:50+af_nicole:50",
+          "speed": 1.0,
+          "pitch": -1.0,
+          "lang": "en-us"
+        }
+      ],
+      "xtts": [
+        "Szofi Granger"
+      ],
+      "notes": {
+        "first": [
+          "reciting her terms, wryly",
+          "even",
+          "even"
+        ],
+        "refer": [
+          "wry",
+          "even",
+          "even"
+        ],
+        "after": [
+          "shaking her head over old friends",
+          "unhurried",
+          "even"
+        ]
+      }
+    },
+    "TM_VoxSrvHalla": {
+      "age": 34,
+      "pitch": "middling, bright underneath",
+      "pace": "easy",
+      "accent": "coast road",
+      "warmth": "cheerful, and trying to be solemn about it",
+      "how": "She was told that thralls are grave and silent. She does manage grave, for about four words.",
+      "greeting": "Good evening. There's a log on for you.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_heart:70+af_aoede:30",
+          "speed": 1.02,
+          "pitch": -0.3,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_nova:40+af_aoede:60",
+          "speed": 1.03,
+          "pitch": -0.2,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_heart:50+af_bella:50",
+          "speed": 1.02,
+          "pitch": -0.4,
+          "lang": "en-us"
+        }
+      ],
+      "xtts": [
+        "Tammie Ema",
+        "Lidiya Szekeres"
+      ],
+      "notes": {
+        "first": [
+          "owning up",
+          "even",
+          "even"
+        ],
+        "refer": [
+          "solemn, nearly",
+          "even",
+          "even"
+        ],
+        "after": [
+          "proud",
+          "even",
+          "even"
+        ]
+      }
+    },
+    "TM_VoxSrvDrift": {
+      "age": 41,
+      "pitch": "soft, mostly breath",
+      "pace": "very slow",
+      "accent": "worn off long ago",
+      "warmth": "gentle, from a long way off",
+      "how": "Hardly there. She speaks the way one folds a towel in a house where people are sleeping.",
+      "greeting": "Good evening. Don't get up.",
+      "chosen": 1,
+      "kokoro": [
+        {
+          "mix": "af_nicole",
+          "speed": 0.86,
+          "pitch": -0.6,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_nicole:70+af_aoede:30",
+          "speed": 0.85,
+          "pitch": -0.9,
+          "lang": "en-us"
+        },
+        {
+          "mix": "af_nicole:60+bf_emma:40",
+          "speed": 0.85,
+          "pitch": -0.7,
+          "lang": "en-gb"
+        }
+      ],
+      "xtts": [
+        "Ana Florence"
+      ],
+      "notes": {
+        "first": [
+          "asking to be overlooked",
+          "slow",
+          "low"
+        ],
+        "refer": [
+          "far off",
+          "slow",
+          "low"
+        ],
+        "after": [
+          "glad",
+          "slow",
+          "low"
+        ]
+      }
+    }
+  },
+  "whispers": {
+    "_": "Far off, in the dark, on the two eerier settings. Several at once and none quite to be made out. Nothing about him, nothing with a threat in it.",
+    "mix": [
+      "af_nicole",
+      "af_nicole:60+bf_emma:40",
+      "am_michael:50+af_nicole:50"
+    ],
+    "speed": 0.82,
+    "say": [
+      [
+        "is there somebody on the stairs",
+        "no, only the snow",
+        "leave the light on, then"
+      ],
+      [
+        "whose turn is it",
+        "yours, it was always yours",
+        "hush, it will wake the fire"
+      ],
+      [
+        "count them again",
+        "all of them, all of them home",
+        "then shut the door softly"
+      ]
+    ]
+  }
+}

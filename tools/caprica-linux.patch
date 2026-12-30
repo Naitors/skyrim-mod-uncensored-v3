@@ -1,0 +1,149 @@
+diff --git a/Caprica/common/ByteSwap.h b/Caprica/common/ByteSwap.h
+index c7873a4..aa4131e 100644
+--- a/Caprica/common/ByteSwap.h
++++ b/Caprica/common/ByteSwap.h
+@@ -4,21 +4,21 @@
+ // These are backported from STL C++23
+ namespace caprica {
+ constexpr uint16_t _Byteswap_ushort(const uint16_t _Val) noexcept {
+-  if (std::_Is_constant_evaluated())
++  if (__builtin_is_constant_evaluated())
+     return static_cast<unsigned short>((_Val << 8) | (_Val >> 8));
+   else
+     return _byteswap_ushort(_Val);
+ }
+ 
+ constexpr uint32_t _Byteswap_ulong(const uint32_t _Val) noexcept {
+-  if (std::_Is_constant_evaluated())
++  if (__builtin_is_constant_evaluated())
+     return (_Val << 24) | ((_Val << 8) & 0x00FF'0000) | ((_Val >> 8) & 0x0000'FF00) | (_Val >> 24);
+   else
+     return _byteswap_ulong(_Val);
+ }
+ 
+ constexpr uint64_t _Byteswap_uint64(const uint64_t _Val) noexcept {
+-  if (std::_Is_constant_evaluated()) {
++  if (__builtin_is_constant_evaluated()) {
+     return (_Val << 56) | ((_Val << 40) & 0x00FF'0000'0000'0000) | ((_Val << 24) & 0x0000'FF00'0000'0000) |
+            ((_Val << 8) & 0x0000'00FF'0000'0000) | ((_Val >> 8) & 0x0000'0000'FF00'0000) |
+            ((_Val >> 24) & 0x0000'0000'00FF'0000) | ((_Val >> 40) & 0x0000'0000'0000'FF00) | (_Val >> 56);
+diff --git a/Caprica/common/CaselessStringComparer.cpp b/Caprica/common/CaselessStringComparer.cpp
+index b377d71..faf60f1 100644
+--- a/Caprica/common/CaselessStringComparer.cpp
++++ b/Caprica/common/CaselessStringComparer.cpp
+@@ -57,8 +57,7 @@ bool pathEq(const identifier_ref& a, const identifier_ref& b) {
+   return caselessEq(std::string_view(a.data(), a.size()), std::string_view(b.data(), b.size()));
+ }
+ 
+-alignas(128) static const __m128i spaces { ' ', ' ', ' ', ' ', ' ', ' ', ' ', ' ',
+-                                           ' ', ' ', ' ', ' ', ' ', ' ', ' ', ' ' };
++alignas(128) static const __m128i spaces = _mm_set1_epi8(' ');
+ 
+ template <bool isNullTerminated>
+ ALWAYS_INLINE bool CaselessIdentifierEqual::equal(const char* a, const char* b, size_t len) {
+diff --git a/Caprica/common/IntrusiveLinkedList.h b/Caprica/common/IntrusiveLinkedList.h
+index 1c8e183..62b71b6 100644
+--- a/Caprica/common/IntrusiveLinkedList.h
++++ b/Caprica/common/IntrusiveLinkedList.h
+@@ -150,8 +150,8 @@ public:
+     }
+ 
+   private:
+-    friend LockstepIteratorWrapper<T2>;
+-    friend ConstLockstepIteratorWrapper<T2>;
++    template <typename> friend struct LockstepIteratorWrapper; public:
++
+     struct {
+       T* self { nullptr };
+       T2* other { nullptr };
+diff --git a/Caprica/common/UtilMacros.h b/Caprica/common/UtilMacros.h
+index 19c4171..6577f5b 100644
+--- a/Caprica/common/UtilMacros.h
++++ b/Caprica/common/UtilMacros.h
+@@ -6,5 +6,6 @@
+ #define NEVER_INLINE __declspec(noinline)
+ 
+ #else
+-#error TODO: Add appropriate defines for GCC/Clang.
++#define ALWAYS_INLINE inline __attribute__((always_inline))
++#define NEVER_INLINE __attribute__((noinline))
+ #endif
+diff --git a/Caprica/common/allocators/ChainedPool.h b/Caprica/common/allocators/ChainedPool.h
+index b3a1a05..b145ad2 100644
+--- a/Caprica/common/allocators/ChainedPool.h
++++ b/Caprica/common/allocators/ChainedPool.h
+@@ -17,7 +17,7 @@ struct ChainedPool {
+ 
+   char* allocate(size_t size);
+   template <typename T, typename... Args>
+-  __declspec(allocator) T* make(Args&&... args) {
++  T* make(Args&&... args) {
+     if (std::is_trivially_destructible<T>::value) {
+       auto t = allocate(sizeof(T));
+       __assume(t != nullptr);
+diff --git a/Caprica/papyrus/PapyrusFunctionParameter.h b/Caprica/papyrus/PapyrusFunctionParameter.h
+index eeff622..191538f 100644
+--- a/Caprica/papyrus/PapyrusFunctionParameter.h
++++ b/Caprica/papyrus/PapyrusFunctionParameter.h
+@@ -42,7 +42,7 @@ struct PapyrusFunctionParameter final {
+     defaultValue = ctx->coerceDefaultValue(defaultValue, type);
+   }
+ 
+-private:
++public:
+   friend IntrusiveLinkedList<PapyrusFunctionParameter>;
+   template <typename T>
+   friend struct IntrusiveLinkedList;
+diff --git a/Caprica/papyrus/PapyrusIdentifier.h b/Caprica/papyrus/PapyrusIdentifier.h
+index ef01fee..5b1136a 100644
+--- a/Caprica/papyrus/PapyrusIdentifier.h
++++ b/Caprica/papyrus/PapyrusIdentifier.h
+@@ -167,7 +167,7 @@ struct PapyrusIdentifier final {
+   void markWritten();
+   PapyrusType resultType() const;
+ 
+-private:
++public:
+   friend expressions::PapyrusMemberAccessExpression;
+   friend PapyrusResolutionContext;
+ 
+diff --git a/Caprica/papyrus/PapyrusValue.h b/Caprica/papyrus/PapyrusValue.h
+index 3071c47..e433d24 100644
+--- a/Caprica/papyrus/PapyrusValue.h
++++ b/Caprica/papyrus/PapyrusValue.h
+@@ -10,6 +10,7 @@
+ #include <pex/PexFile.h>
+ #include <pex/PexValue.h>
+ 
++namespace caprica { namespace papyrus { struct PapyrusResolutionContext; } }
+ namespace caprica { namespace papyrus {
+ 
+ enum class PapyrusValueType {
+diff --git a/Caprica/papyrus/expressions/PapyrusFunctionCallExpression.h b/Caprica/papyrus/expressions/PapyrusFunctionCallExpression.h
+index eb129e4..73ddf11 100644
+--- a/Caprica/papyrus/expressions/PapyrusFunctionCallExpression.h
++++ b/Caprica/papyrus/expressions/PapyrusFunctionCallExpression.h
+@@ -23,7 +23,7 @@ struct PapyrusFunctionCallExpression final : public PapyrusExpression {
+     Parameter(const Parameter&) = delete;
+     ~Parameter() = default;
+ 
+-  private:
++  public:
+     template <typename T>
+     friend struct IntrusiveLinkedList;
+     template <typename T>
+diff --git a/Caprica/papyrus/parser/PapyrusLexer.cpp b/Caprica/papyrus/parser/PapyrusLexer.cpp
+index 7f26afe..9cc3e31 100644
+--- a/Caprica/papyrus/parser/PapyrusLexer.cpp
++++ b/Caprica/papyrus/parser/PapyrusLexer.cpp
+@@ -475,9 +475,7 @@ StartOver:
+         getChar();
+       }
+ 
+-      static const __m128i identifierChars = {
+-        'a', 'z', 'A', 'Z', '0', '9', '_', '_', ':', ':', '\0',
+-      };
++      static const __m128i identifierChars = _mm_setr_epi8('a','z','A','Z','0','9','_','_',':',':',0,0,0,0,0,0);
+ 
+       int idx = 0;
+       do {

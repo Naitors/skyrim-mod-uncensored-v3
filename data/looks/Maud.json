@@ -1,0 +1,95 @@
+{
+  "_": "SPOILERS. How Maud looks. The rules: expansion-build.md, \"How the eight look\". shape: from -2 to 2 among the women of the same race. body: from -1 to 1. Faces are made on the gaming PC by tools/faces.py, the fixed body by tools/bodies.py.",
+  "outline": "small and bell-shaped under seven flames, long loose hair",
+  "colour": [
+    146,
+    88,
+    36
+  ],
+  "colour_name": "honey and russet",
+  "hair": "honey brown, very long, loose and curling",
+  "signature": "the wreath of seven lit candle-ends, and the linen across her eyes",
+  "detail": "a brown moth asleep in her wreath, wings flat, out of reach of the flames; it is real and she knows its name",
+  "age": 30,
+  "height": 0.96,
+  "face": {
+    "races": [
+      "Redguard"
+    ],
+    "shape": {
+      "long": -1.5,
+      "jaw": -0.5,
+      "chin": -1,
+      "nose_long": -1,
+      "nose_wide": 1,
+      "nose_hook": -1,
+      "mouth_wide": 0.5,
+      "lips": 2,
+      "brow_heavy": 0,
+      "brow_arch": 0.5,
+      "eyes_large": 0.3,
+      "eyes_apart": 0.5,
+      "cheekbones": 0.3
+    },
+    "words": "a round soft heart of a face; a short nose; a full mouth always about to laugh; dimples",
+    "skin": "warm brown, clear, young",
+    "eyes": "pale amber, behind the linen",
+    "brows": "brown, soft, rounded",
+    "lips": "full, glossed with beeswax",
+    "makeup": "none; a smudge of soot at one temple",
+    "marks": [
+      {
+        "kind": "freckles",
+        "at": "nose_bridge",
+        "spread": [
+          0.16,
+          0.05
+        ],
+        "count": 70,
+        "size": [
+          0.0025,
+          0.006
+        ],
+        "colour": [
+          96,
+          54,
+          34
+        ],
+        "much": 0.5
+      },
+      {
+        "kind": "smudge",
+        "at": "temple_right",
+        "spread": [
+          0.03,
+          0.05
+        ],
+        "colour": [
+          30,
+          24,
+          22
+        ],
+        "much": 0.3
+      }
+    ]
+  },
+  "body": {
+    "weight": 70,
+    "shoulders": -0.4,
+    "arms": -0.2,
+    "ribs": -0.1,
+    "bust": 0.2,
+    "waist": 0.1,
+    "belly": 0.2,
+    "hips": 0.5,
+    "thighs": 0.4,
+    "calves": 0.2,
+    "muscle": -0.4
+  },
+  "light": {
+    "side": "both",
+    "high": "her own seven flames, from above her brow; the lamp in the room stays low and to the left",
+    "warm": "the warmest in the house",
+    "why": "Seven small flames above a face make hollows, so a low warm light from the left fills in under the brow and the linen: a round, soft, laughing face, and the russet in the hair catches fire at the edges."
+  }
+}

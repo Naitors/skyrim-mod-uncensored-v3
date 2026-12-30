@@ -1,0 +1,28 @@
+{
+ "_": "How far the origin of each of Skyrim's own pieces is above its foot, in game units. Nobody who built this had the game: 0 means \"taken to stand on its origin\". tools/ware_heights.py reads the real numbers out of Skyrim.esm on the PC and writes them here.",
+ "measured": false,
+ "foot": {
+  "SilverPlate01": 0.0,
+  "SilverPlatter01": 0.0,
+  "SilverBowl01": 0.0,
+  "SilverBowl02": 0.0,
+  "SilverGoblet01": 0.0,
+  "SilverGoblet02": 0.0,
+  "SilverJug01": 0.0,
+  "SilverCandleStick01Off": 0.0,
+  "SilverCandleStick02Off": 0.0,
+  "GlazedPlate01": 0.0,
+  "GlazedBowl01": 0.0,
+  "GlazedBowl02": 0.0,
+  "GlazedCup01": 0.0,
+  "GlazedGoblet01": 0.0,
+  "GlazedJugLarge01": 0.0,
+  "GlazedJugLarge01Nordic": 0.0,
+  "GlazedJugSmall01": 0.0,
+  "GlazedJugSmall01Nordic": 0.0,
+  "GlazedPot01": 0.0,
+  "GlazedPot02": 0.0,
+  "BasicFork01": 0.0,
+  "BasicKnife01": 0.0
+ }
+}
